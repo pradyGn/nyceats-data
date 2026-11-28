@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-20T02:18:12Z",
+  "generated_at": "2026-11-28T20:45:15Z",
   "ttl_seconds": 600,
   "events": [
     {
@@ -1994,6 +1994,254 @@
       "event_desc": "Official guest burger collaboration series.",
       "event_location": "Gertrude's, 605 Carlton Ave, Brooklyn, NY 11238",
       "more_info": "official page: https://www.gertrudes.nyc/happenings"
+    },
+    {
+      "event_id": 76,
+      "event_date": "2027-07-08",
+      "event_name": "Harlem Summer Nights 2027",
+      "event_desc": "Weekly open-air food market and cultural series under the 12th Avenue viaduct at West 133rd Street in West Harlem, on eight Thursdays from Jul 8 to Aug 26, 2027, 4:00 PM - 10:00 PM. Free with RSVP; dates are subject to final permits.",
+      "event_location": "Under the Arches, 12th Ave & W 133rd St, West Harlem, New York, NY",
+      "more_info": "official page: https://www.harlemsummernights.com/"
+    },
+    {
+      "event_id": 76,
+      "event_date": "2027-07-15",
+      "event_name": "Harlem Summer Nights 2027",
+      "event_desc": "Weekly open-air food market and cultural series under the 12th Avenue viaduct at West 133rd Street in West Harlem, on eight Thursdays from Jul 8 to Aug 26, 2027, 4:00 PM - 10:00 PM. Free with RSVP; dates are subject to final permits.",
+      "event_location": "Under the Arches, 12th Ave & W 133rd St, West Harlem, New York, NY",
+      "more_info": "official page: https://www.harlemsummernights.com/"
+    },
+    {
+      "event_id": 76,
+      "event_date": "2027-07-22",
+      "event_name": "Harlem Summer Nights 2027",
+      "event_desc": "Weekly open-air food market and cultural series under the 12th Avenue viaduct at West 133rd Street in West Harlem, on eight Thursdays from Jul 8 to Aug 26, 2027, 4:00 PM - 10:00 PM. Free with RSVP; dates are subject to final permits.",
+      "event_location": "Under the Arches, 12th Ave & W 133rd St, West Harlem, New York, NY",
+      "more_info": "official page: https://www.harlemsummernights.com/"
+    },
+    {
+      "event_id": 76,
+      "event_date": "2027-07-29",
+      "event_name": "Harlem Summer Nights 2027",
+      "event_desc": "Weekly open-air food market and cultural series under the 12th Avenue viaduct at West 133rd Street in West Harlem, on eight Thursdays from Jul 8 to Aug 26, 2027, 4:00 PM - 10:00 PM. Free with RSVP; dates are subject to final permits.",
+      "event_location": "Under the Arches, 12th Ave & W 133rd St, West Harlem, New York, NY",
+      "more_info": "official page: https://www.harlemsummernights.com/"
+    },
+    {
+      "event_id": 76,
+      "event_date": "2027-08-05",
+      "event_name": "Harlem Summer Nights 2027",
+      "event_desc": "Weekly open-air food market and cultural series under the 12th Avenue viaduct at West 133rd Street in West Harlem, on eight Thursdays from Jul 8 to Aug 26, 2027, 4:00 PM - 10:00 PM. Free with RSVP; dates are subject to final permits.",
+      "event_location": "Under the Arches, 12th Ave & W 133rd St, West Harlem, New York, NY",
+      "more_info": "official page: https://www.harlemsummernights.com/"
+    },
+    {
+      "event_id": 76,
+      "event_date": "2027-08-12",
+      "event_name": "Harlem Summer Nights 2027",
+      "event_desc": "Weekly open-air food market and cultural series under the 12th Avenue viaduct at West 133rd Street in West Harlem, on eight Thursdays from Jul 8 to Aug 26, 2027, 4:00 PM - 10:00 PM. Free with RSVP; dates are subject to final permits.",
+      "event_location": "Under the Arches, 12th Ave & W 133rd St, West Harlem, New York, NY",
+      "more_info": "official page: https://www.harlemsummernights.com/"
+    },
+    {
+      "event_id": 76,
+      "event_date": "2027-08-19",
+      "event_name": "Harlem Summer Nights 2027",
+      "event_desc": "Weekly open-air food market and cultural series under the 12th Avenue viaduct at West 133rd Street in West Harlem, on eight Thursdays from Jul 8 to Aug 26, 2027, 4:00 PM - 10:00 PM. Free with RSVP; dates are subject to final permits.",
+      "event_location": "Under the Arches, 12th Ave & W 133rd St, West Harlem, New York, NY",
+      "more_info": "official page: https://www.harlemsummernights.com/"
+    },
+    {
+      "event_id": 76,
+      "event_date": "2027-08-26",
+      "event_name": "Harlem Summer Nights 2027",
+      "event_desc": "Weekly open-air food market and cultural series under the 12th Avenue viaduct at West 133rd Street in West Harlem, on eight Thursdays from Jul 8 to Aug 26, 2027, 4:00 PM - 10:00 PM. Free with RSVP; dates are subject to final permits.",
+      "event_location": "Under the Arches, 12th Ave & W 133rd St, West Harlem, New York, NY",
+      "more_info": "official page: https://www.harlemsummernights.com/"
+    },
+    {
+      "event_id": 56,
+      "event_date": "2027 (dates TBA)",
+      "event_name": "Lunar New Year Holiday Market & Celebration 2027",
+      "event_desc": "Lunar New Year market and celebration in Chinatown from Welcome to Chinatown. Lunar New Year falls on Feb 6, 2027; dates and venue not yet announced.",
+      "event_location": "Chinatown, New York, NY",
+      "more_info": "official page: https://welcometochinatown.com/events/"
+    },
+    {
+      "event_id": 57,
+      "event_date": "2027 (dates TBA)",
+      "event_name": "Big Easy Dinner at JBF 2027",
+      "event_desc": "Mardi Gras-themed dinner at Platform by JBF on Pier 57. Mardi Gras falls on Feb 9, 2027; a 2027 dinner has not been announced.",
+      "event_location": "Platform by JBF at Pier 57, 25 11th Ave, New York, NY 10011",
+      "more_info": "official page: https://www.jamesbeard.org/platform"
+    },
+    {
+      "event_id": 58,
+      "event_date": "2027 (dates TBA)",
+      "event_name": "Opening Bash 2027 (NYC Beer Week kickoff)",
+      "event_desc": "Tasting festival that opens NYC Beer Week, from the NYC Brewers Guild. Past editions were held on a Saturday in late February. 2027 date and venue not yet announced.",
+      "event_location": "Venue TBA",
+      "more_info": "official page: https://www.nycbrewed.com/"
+    },
+    {
+      "event_id": 62,
+      "event_date": "2027 (dates TBA)",
+      "event_name": "The Bloody Mary Festival - New York City 2027",
+      "event_desc": "Touring Bloody Mary tasting festival. A 2027 New York City stop has not been announced.",
+      "event_location": "Brooklyn venue TBA",
+      "more_info": "official page: https://www.thebloodymaryfest.com/"
+    },
+    {
+      "event_id": 63,
+      "event_date": "2027 (dates TBA)",
+      "event_name": "JAPAN Fes New York (2027 season)",
+      "event_desc": "Japanese street food festival that pops up in neighborhoods across New York City from spring to fall. The 2027 schedule has not been announced.",
+      "event_location": "Rotating NYC neighborhoods (Manhattan/Queens/Brooklyn) + New Rochelle",
+      "more_info": "official page: https://www.japanfes.com/"
+    },
+    {
+      "event_id": 64,
+      "event_date": "2027 (dates TBA)",
+      "event_name": "UBELAND New York NYC 2027",
+      "event_desc": "Ube-focused Filipino food festival from Philippines Fest, held a few times a year. 2027 dates not yet announced.",
+      "event_location": "Broadway between E 12th St and E 13th St, New York, NY 10003",
+      "more_info": "official social/event page: https://www.instagram.com/philippinesfest/"
+    },
+    {
+      "event_id": 65,
+      "event_date": "2027 (dates TBA)",
+      "event_name": "Pig Beach BBQ Benefit 2027",
+      "event_desc": "Barbecue benefit at Pig Beach in Astoria for the Jeff Michner Foundation, honoring the late Pig Beach chef. Past editions were held in late April. 2027 date not yet announced.",
+      "event_location": "Pig Beach BBQ, 35-37 36th St, Astoria, NY 11106",
+      "more_info": "official page: https://jeffmichnerfoundation.com/"
+    },
+    {
+      "event_id": 68,
+      "event_date": "2027-05-08",
+      "event_name": "Bronx Night Market (Spring 2027)",
+      "event_desc": "Open-air market on the Grand Concourse with food vendors representing dozens of countries, in its 10th season. Saturday, May 8, 2027, 12:00 PM - 7:00 PM. Free with RSVP; dates are subject to final permits.",
+      "event_location": "Grand Concourse & E 161st St, Bronx, NY",
+      "more_info": "official page: https://www.bronxnightmarket.com/"
+    },
+    {
+      "event_id": 69,
+      "event_date": "2027 (dates TBA)",
+      "event_name": "Queens Taste 2027",
+      "event_desc": "Tasting event from the Queens Economic Development Corporation, with samples from Queens restaurants and drink makers. 2027 date and venue not yet announced.",
+      "event_location": "Venue TBA",
+      "more_info": "official page: https://www.queenstaste.org/"
+    },
+    {
+      "event_id": 70,
+      "event_date": "2027-05-15",
+      "event_name": "Taste of Tribeca 2027",
+      "event_desc": "Tribeca food festival raising money for arts programs at PS 150 and PS 234, with tastings from neighborhood restaurants. Saturday, May 15, 2027, 11:30 AM - 3:00 PM.",
+      "event_location": "Greenwich St & Duane St, Tribeca, New York, NY 10013",
+      "more_info": "official page: https://tasteoftribeca.com/"
+    },
+    {
+      "event_id": 71,
+      "event_date": "2027-05-15",
+      "event_name": "9th Avenue International Food Festival 2027",
+      "event_desc": "One of New York's oldest street food festivals, running along 9th Avenue in Hell's Kitchen since 1973. Saturday, May 15 and Sunday, May 16, 2027, 10:00 AM - 6:00 PM.",
+      "event_location": "9th Avenue between W 42nd St and W 57th St, Hell's Kitchen, New York, NY",
+      "more_info": "official page: https://www.ninthavenuefoodfestival.com/"
+    },
+    {
+      "event_id": 71,
+      "event_date": "2027-05-16",
+      "event_name": "9th Avenue International Food Festival 2027",
+      "event_desc": "One of New York's oldest street food festivals, running along 9th Avenue in Hell's Kitchen since 1973. Saturday, May 15 and Sunday, May 16, 2027, 10:00 AM - 6:00 PM.",
+      "event_location": "9th Avenue between W 42nd St and W 57th St, Hell's Kitchen, New York, NY",
+      "more_info": "official page: https://www.ninthavenuefoodfestival.com/"
+    },
+    {
+      "event_id": 73,
+      "event_date": "2027 (dates TBA)",
+      "event_name": "Borinquen Heritage Fest 2027",
+      "event_desc": "Puerto Rican cultural festival on Staten Island with traditional food, music and dance. 2027 date not yet announced.",
+      "event_location": "Snug Harbor Cultural Center & Botanical Garden, 1000 Richmond Terrace, Staten Island, NY 10301",
+      "more_info": "official page: https://www.sipra25.org/"
+    },
+    {
+      "event_id": 74,
+      "event_date": "Summer 2027 (dates TBA)",
+      "event_name": "The Great Nosh 2027",
+      "event_desc": "The Jewish Food Society's food festival on Governors Island, pairing chefs and restaurants on dishes that celebrate Jewish food. Returns in summer 2027; dates not yet announced.",
+      "event_location": "Play Lawns, Governors Island, New York, NY",
+      "more_info": "official page: https://thegreatnosh.com/"
+    },
+    {
+      "event_id": 75,
+      "event_date": "2027 (dates TBA)",
+      "event_name": "Toñita Fest NYC 2027",
+      "event_desc": "Block party on Grand Street hosted by Toñita's, the Williamsburg social club open since 1974. 2027 date not yet announced.",
+      "event_location": "Grand St between Driggs Ave and Roebling St, Brooklyn, NY 11211",
+      "more_info": "official social/event page: https://www.facebook.com/tonitasny/"
+    },
+    {
+      "event_id": 77,
+      "event_date": "2027 (dates TBA)",
+      "event_name": "Family Style New York (Family Style Food Festival) 2027",
+      "event_desc": "Food and streetwear festival from Complex. 2027 New York date and venue not yet announced.",
+      "event_location": "Venue TBA",
+      "more_info": "official page: https://www.familystylefest.com/"
+    },
+    {
+      "event_id": 80,
+      "event_date": "2027 (dates TBA)",
+      "event_name": "Feast of San Gennaro 2027",
+      "event_desc": "Little Italy's 11-day street festival on Mulberry Street, held in mid to late September. 2027 dates not yet announced.",
+      "event_location": "Mulberry St and surrounding blocks, Little Italy, New York, NY",
+      "more_info": "official page: https://sangennaronyc.org/"
+    },
+    {
+      "event_id": 82,
+      "event_date": "2027 (dates TBA)",
+      "event_name": "Creole Food Festival - New York City 2027 Grand Tasting",
+      "event_desc": "Touring festival of Creole and Louisiana food, with a Grand Tasting in Brooklyn in past years. 2027 date and venue not yet announced.",
+      "event_location": "Venue TBA",
+      "more_info": "official page: https://www.creolefoodfestival.com/newyorkcity"
+    },
+    {
+      "event_id": 83,
+      "event_date": "2027 (dates TBA)",
+      "event_name": "CiderFeast Brooklyn 2027",
+      "event_desc": "Cider tasting festival at Industry City, part of the East Coast CiderFeast series. 2027 date not yet announced.",
+      "event_location": "Industry City, Brooklyn, NY",
+      "more_info": "official page: https://ciderfeasthq.com/"
+    },
+    {
+      "event_id": 85,
+      "event_date": "2027 (dates TBA)",
+      "event_name": "Smorgasburg 2027",
+      "event_desc": "Open-air food market with dozens of local vendors at several New York City sites. The 2027 season has not been announced.",
+      "event_location": "Multiple NYC locations: Oculus/WTC, Williamsburg, Prospect Park, Central Park",
+      "more_info": "official page: https://www.smorgasburg.com/"
+    },
+    {
+      "event_id": 86,
+      "event_date": "2027 (dates TBA)",
+      "event_name": "Queens Night Market 2027",
+      "event_desc": "Saturday night market in Flushing Meadows Corona Park with vendors from dozens of countries. Past seasons opened in April. 2027 season not yet announced.",
+      "event_location": "Behind the New York Hall of Science, 47-01 111th St, Flushing Meadows Corona Park, Queens, NY 11368",
+      "more_info": "official page: https://queensnightmarket.com/faq"
+    },
+    {
+      "event_id": 87,
+      "event_date": "Summer 2027 (dates TBA)",
+      "event_name": "NYC Restaurant Week (Summer 2027)",
+      "event_desc": "Citywide prix-fixe dining program at hundreds of restaurants. Summer 2027 dates not yet announced.",
+      "event_location": "Various participating restaurants across New York City",
+      "more_info": "official page: https://www.nyctourism.com/restaurant-week/"
+    },
+    {
+      "event_id": 88,
+      "event_date": "2027-10-09",
+      "event_name": "Bronx Night Market (Fall 2027)",
+      "event_desc": "Open-air market on the Grand Concourse with food vendors representing dozens of countries, in its 10th season. Saturday, Oct 9, 2027, 12:00 PM - 7:00 PM. Free with RSVP; dates are subject to final permits.",
+      "event_location": "Grand Concourse & E 161st St, Bronx, NY",
+      "more_info": "official page: https://www.bronxnightmarket.com/"
     }
   ]
 }
