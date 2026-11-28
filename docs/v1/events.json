@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T21:05:19Z",
+  "generated_at": "2026-11-28T21:51:05Z",
   "ttl_seconds": 600,
   "events": [
     {
@@ -2287,31 +2287,31 @@
       "event_id": 117,
       "event_date": "2026-12-05",
       "event_name": "Welcome to Chinatown Holiday Market",
-      "event_desc": "Free indoor holiday market from Welcome to Chinatown with 57 small businesses, about 13 of them food and drink. Saturdays 12:00 PM - 8:00 PM; open Thursdays to Sundays through Dec 24, 2026. Food makers include Rose's Pineapple Shorts, Hoyehh Chili Oil and Homecoming Matcha.",
-      "event_location": "115 Bowery, Chinatown, New York, NY 10002",
+      "event_desc": "Free holiday market of 50+ small business brands at the Welcome to Chinatown Hub, including makers of sauces, snacks, teas and pastries. Open Thursdays to Sundays through Dec 24, 2026: noon to 8 PM Fridays and Saturdays, noon to 6 PM Thursdays and Sundays. Food makers include Hoyehh Chili Oil, Homecoming Matcha and Hei Butter.",
+      "event_location": "Welcome to Chinatown Hub, 115 Bowery, Chinatown, New York, NY 10002",
       "more_info": "official page: https://welcometochinatown.com/holiday-market-2026"
     },
     {
       "event_id": 117,
       "event_date": "2026-12-12",
       "event_name": "Welcome to Chinatown Holiday Market",
-      "event_desc": "Free indoor holiday market from Welcome to Chinatown with 57 small businesses, about 13 of them food and drink. Saturdays 12:00 PM - 8:00 PM; open Thursdays to Sundays through Dec 24, 2026. Food makers include Rose's Pineapple Shorts, Hoyehh Chili Oil and Homecoming Matcha.",
-      "event_location": "115 Bowery, Chinatown, New York, NY 10002",
+      "event_desc": "Free holiday market of 50+ small business brands at the Welcome to Chinatown Hub, including makers of sauces, snacks, teas and pastries. Open Thursdays to Sundays through Dec 24, 2026: noon to 8 PM Fridays and Saturdays, noon to 6 PM Thursdays and Sundays. Food makers include Hoyehh Chili Oil, Homecoming Matcha and Hei Butter.",
+      "event_location": "Welcome to Chinatown Hub, 115 Bowery, Chinatown, New York, NY 10002",
       "more_info": "official page: https://welcometochinatown.com/holiday-market-2026"
     },
     {
       "event_id": 117,
       "event_date": "2026-12-19",
       "event_name": "Welcome to Chinatown Holiday Market",
-      "event_desc": "Free indoor holiday market from Welcome to Chinatown with 57 small businesses, about 13 of them food and drink. Saturdays 12:00 PM - 8:00 PM; open Thursdays to Sundays through Dec 24, 2026. Food makers include Rose's Pineapple Shorts, Hoyehh Chili Oil and Homecoming Matcha.",
-      "event_location": "115 Bowery, Chinatown, New York, NY 10002",
+      "event_desc": "Free holiday market of 50+ small business brands at the Welcome to Chinatown Hub, including makers of sauces, snacks, teas and pastries. Open Thursdays to Sundays through Dec 24, 2026: noon to 8 PM Fridays and Saturdays, noon to 6 PM Thursdays and Sundays. Food makers include Hoyehh Chili Oil, Homecoming Matcha and Hei Butter.",
+      "event_location": "Welcome to Chinatown Hub, 115 Bowery, Chinatown, New York, NY 10002",
       "more_info": "official page: https://welcometochinatown.com/holiday-market-2026"
     },
     {
       "event_id": 118,
       "event_date": "2026-12-05",
       "event_name": "Union Square Holiday Market",
-      "event_desc": "Free open-air holiday market from Urbanspace with about 180 booths, 44 of them food and drink. Open daily through Dec 24, 2026. Food stalls include Angry Archie's lobster rolls, Destination Dumplings and Wafels & Dinges.",
+      "event_desc": "Free open-air holiday market from Urbanspace with about 180 booths, 44 of them food and drink. Open daily through Dec 24, 2026: 11 AM to 8 PM Sundays to Wednesdays, 11 AM to 9 PM Thursdays and Fridays, 10 AM to 9 PM Saturdays. Food stalls include Angry Archie's lobster rolls, Destination Dumplings and Wafels & Dinges.",
       "event_location": "Union Square Park, 14th St and Broadway, New York, NY 10003",
       "more_info": "official page: https://urbanspacemarkets.com/pages/union-square"
     },
@@ -2319,7 +2319,7 @@
       "event_id": 118,
       "event_date": "2026-12-12",
       "event_name": "Union Square Holiday Market",
-      "event_desc": "Free open-air holiday market from Urbanspace with about 180 booths, 44 of them food and drink. Open daily through Dec 24, 2026. Food stalls include Angry Archie's lobster rolls, Destination Dumplings and Wafels & Dinges.",
+      "event_desc": "Free open-air holiday market from Urbanspace with about 180 booths, 44 of them food and drink. Open daily through Dec 24, 2026: 11 AM to 8 PM Sundays to Wednesdays, 11 AM to 9 PM Thursdays and Fridays, 10 AM to 9 PM Saturdays. Food stalls include Angry Archie's lobster rolls, Destination Dumplings and Wafels & Dinges.",
       "event_location": "Union Square Park, 14th St and Broadway, New York, NY 10003",
       "more_info": "official page: https://urbanspacemarkets.com/pages/union-square"
     },
@@ -2327,7 +2327,7 @@
       "event_id": 118,
       "event_date": "2026-12-19",
       "event_name": "Union Square Holiday Market",
-      "event_desc": "Free open-air holiday market from Urbanspace with about 180 booths, 44 of them food and drink. Open daily through Dec 24, 2026. Food stalls include Angry Archie's lobster rolls, Destination Dumplings and Wafels & Dinges.",
+      "event_desc": "Free open-air holiday market from Urbanspace with about 180 booths, 44 of them food and drink. Open daily through Dec 24, 2026: 11 AM to 8 PM Sundays to Wednesdays, 11 AM to 9 PM Thursdays and Fridays, 10 AM to 9 PM Saturdays. Food stalls include Angry Archie's lobster rolls, Destination Dumplings and Wafels & Dinges.",
       "event_location": "Union Square Park, 14th St and Broadway, New York, NY 10003",
       "more_info": "official page: https://urbanspacemarkets.com/pages/union-square"
     },
@@ -2335,7 +2335,7 @@
       "event_id": 119,
       "event_date": "2026-12-05",
       "event_name": "Columbus Circle Holiday Market",
-      "event_desc": "Free holiday market from Urbanspace at the southwest corner of Central Park, with 129 booths, 31 of them food and drink. Open daily Dec 1 to 31, 2026. Food stalls include Menya Jiro ramen, D'Abruzzo NYC lamb skewers and Fondue Baguette.",
+      "event_desc": "Free holiday market from Urbanspace at the southwest corner of Central Park, with 129 booths, 31 of them food and drink. Open daily Dec 1 to 31, 2026; it closed on Christmas Day in 2025. Food stalls include Menya Jiro ramen, D'Abruzzo NYC lamb skewers and Fondue Baguette.",
       "event_location": "Columbus Circle, 59th St and Central Park West, New York, NY 10023",
       "more_info": "official page: https://urbanspacemarkets.com/pages/columbus-circle"
     },
@@ -2343,7 +2343,7 @@
       "event_id": 119,
       "event_date": "2026-12-12",
       "event_name": "Columbus Circle Holiday Market",
-      "event_desc": "Free holiday market from Urbanspace at the southwest corner of Central Park, with 129 booths, 31 of them food and drink. Open daily Dec 1 to 31, 2026. Food stalls include Menya Jiro ramen, D'Abruzzo NYC lamb skewers and Fondue Baguette.",
+      "event_desc": "Free holiday market from Urbanspace at the southwest corner of Central Park, with 129 booths, 31 of them food and drink. Open daily Dec 1 to 31, 2026; it closed on Christmas Day in 2025. Food stalls include Menya Jiro ramen, D'Abruzzo NYC lamb skewers and Fondue Baguette.",
       "event_location": "Columbus Circle, 59th St and Central Park West, New York, NY 10023",
       "more_info": "official page: https://urbanspacemarkets.com/pages/columbus-circle"
     },
@@ -2351,7 +2351,7 @@
       "event_id": 119,
       "event_date": "2026-12-19",
       "event_name": "Columbus Circle Holiday Market",
-      "event_desc": "Free holiday market from Urbanspace at the southwest corner of Central Park, with 129 booths, 31 of them food and drink. Open daily Dec 1 to 31, 2026. Food stalls include Menya Jiro ramen, D'Abruzzo NYC lamb skewers and Fondue Baguette.",
+      "event_desc": "Free holiday market from Urbanspace at the southwest corner of Central Park, with 129 booths, 31 of them food and drink. Open daily Dec 1 to 31, 2026; it closed on Christmas Day in 2025. Food stalls include Menya Jiro ramen, D'Abruzzo NYC lamb skewers and Fondue Baguette.",
       "event_location": "Columbus Circle, 59th St and Central Park West, New York, NY 10023",
       "more_info": "official page: https://urbanspacemarkets.com/pages/columbus-circle"
     },
@@ -2359,7 +2359,7 @@
       "event_id": 119,
       "event_date": "2026-12-26",
       "event_name": "Columbus Circle Holiday Market",
-      "event_desc": "Free holiday market from Urbanspace at the southwest corner of Central Park, with 129 booths, 31 of them food and drink. Open daily Dec 1 to 31, 2026. Food stalls include Menya Jiro ramen, D'Abruzzo NYC lamb skewers and Fondue Baguette.",
+      "event_desc": "Free holiday market from Urbanspace at the southwest corner of Central Park, with 129 booths, 31 of them food and drink. Open daily Dec 1 to 31, 2026; it closed on Christmas Day in 2025. Food stalls include Menya Jiro ramen, D'Abruzzo NYC lamb skewers and Fondue Baguette.",
       "event_location": "Columbus Circle, 59th St and Central Park West, New York, NY 10023",
       "more_info": "official page: https://urbanspacemarkets.com/pages/columbus-circle"
     },
@@ -2367,7 +2367,7 @@
       "event_id": 120,
       "event_date": "2026-12-05",
       "event_name": "Bank of America Winter Village at Bryant Park",
-      "event_desc": "Free to visit: The Lodge food hall by the rink is open 10:00 AM - 10:00 PM through Feb 28, 2027, and the holiday shops run through Jan 3, with 73 food and drink booths in all. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
       "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
       "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
     },
@@ -2375,7 +2375,7 @@
       "event_id": 120,
       "event_date": "2026-12-12",
       "event_name": "Bank of America Winter Village at Bryant Park",
-      "event_desc": "Free to visit: The Lodge food hall by the rink is open 10:00 AM - 10:00 PM through Feb 28, 2027, and the holiday shops run through Jan 3, with 73 food and drink booths in all. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
       "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
       "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
     },
@@ -2383,7 +2383,7 @@
       "event_id": 120,
       "event_date": "2026-12-19",
       "event_name": "Bank of America Winter Village at Bryant Park",
-      "event_desc": "Free to visit: The Lodge food hall by the rink is open 10:00 AM - 10:00 PM through Feb 28, 2027, and the holiday shops run through Jan 3, with 73 food and drink booths in all. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
       "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
       "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
     },
@@ -2391,7 +2391,7 @@
       "event_id": 120,
       "event_date": "2026-12-26",
       "event_name": "Bank of America Winter Village at Bryant Park",
-      "event_desc": "Free to visit: The Lodge food hall by the rink is open 10:00 AM - 10:00 PM through Feb 28, 2027, and the holiday shops run through Jan 3, with 73 food and drink booths in all. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
       "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
       "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
     },
@@ -2399,7 +2399,7 @@
       "event_id": 120,
       "event_date": "2027-01-02",
       "event_name": "Bank of America Winter Village at Bryant Park",
-      "event_desc": "Free to visit: The Lodge food hall by the rink is open 10:00 AM - 10:00 PM through Feb 28, 2027, and the holiday shops run through Jan 3, with 73 food and drink booths in all. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
       "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
       "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
     },
@@ -2407,7 +2407,7 @@
       "event_id": 120,
       "event_date": "2027-01-09",
       "event_name": "Bank of America Winter Village at Bryant Park",
-      "event_desc": "Free to visit: The Lodge food hall by the rink is open 10:00 AM - 10:00 PM through Feb 28, 2027, and the holiday shops run through Jan 3, with 73 food and drink booths in all. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
       "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
       "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
     },
@@ -2415,7 +2415,7 @@
       "event_id": 120,
       "event_date": "2027-01-16",
       "event_name": "Bank of America Winter Village at Bryant Park",
-      "event_desc": "Free to visit: The Lodge food hall by the rink is open 10:00 AM - 10:00 PM through Feb 28, 2027, and the holiday shops run through Jan 3, with 73 food and drink booths in all. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
       "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
       "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
     },
@@ -2423,7 +2423,7 @@
       "event_id": 120,
       "event_date": "2027-01-23",
       "event_name": "Bank of America Winter Village at Bryant Park",
-      "event_desc": "Free to visit: The Lodge food hall by the rink is open 10:00 AM - 10:00 PM through Feb 28, 2027, and the holiday shops run through Jan 3, with 73 food and drink booths in all. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
       "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
       "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
     },
@@ -2431,7 +2431,7 @@
       "event_id": 120,
       "event_date": "2027-01-30",
       "event_name": "Bank of America Winter Village at Bryant Park",
-      "event_desc": "Free to visit: The Lodge food hall by the rink is open 10:00 AM - 10:00 PM through Feb 28, 2027, and the holiday shops run through Jan 3, with 73 food and drink booths in all. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
       "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
       "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
     },
@@ -2439,7 +2439,7 @@
       "event_id": 120,
       "event_date": "2027-02-06",
       "event_name": "Bank of America Winter Village at Bryant Park",
-      "event_desc": "Free to visit: The Lodge food hall by the rink is open 10:00 AM - 10:00 PM through Feb 28, 2027, and the holiday shops run through Jan 3, with 73 food and drink booths in all. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
       "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
       "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
     },
@@ -2447,7 +2447,7 @@
       "event_id": 120,
       "event_date": "2027-02-13",
       "event_name": "Bank of America Winter Village at Bryant Park",
-      "event_desc": "Free to visit: The Lodge food hall by the rink is open 10:00 AM - 10:00 PM through Feb 28, 2027, and the holiday shops run through Jan 3, with 73 food and drink booths in all. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
       "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
       "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
     },
@@ -2455,7 +2455,7 @@
       "event_id": 120,
       "event_date": "2027-02-20",
       "event_name": "Bank of America Winter Village at Bryant Park",
-      "event_desc": "Free to visit: The Lodge food hall by the rink is open 10:00 AM - 10:00 PM through Feb 28, 2027, and the holiday shops run through Jan 3, with 73 food and drink booths in all. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
       "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
       "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
     },
@@ -2463,7 +2463,7 @@
       "event_id": 120,
       "event_date": "2027-02-27",
       "event_name": "Bank of America Winter Village at Bryant Park",
-      "event_desc": "Free to visit: The Lodge food hall by the rink is open 10:00 AM - 10:00 PM through Feb 28, 2027, and the holiday shops run through Jan 3, with 73 food and drink booths in all. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
       "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
       "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
     },
@@ -2471,47 +2471,47 @@
       "event_id": 121,
       "event_date": "2026-12-04",
       "event_name": "Panettone Tastings on Arthur Avenue",
-      "event_desc": "Free tastings of handmade panettone with the baker from Pasticceria Lisita: Friday, Dec 4, 2026 at the Arthur Avenue Retail Market, then Saturday, Dec 5 at Borgatti's Ravioli & Egg Noodles, Cerini Coffee & Gifts and Arthur Cantina.",
-      "event_location": "Arthur Avenue Retail Market, 2344 Arthur Ave, Belmont, Bronx, NY 10458",
+      "event_desc": "Free tastings of handmade panettone with the baker from Pasticceria Lisita, two hours at each stop: Friday, Dec 4, 2026 at the Arthur Avenue Retail Market (2344 Arthur Ave), then Saturday, Dec 5 at Borgatti's Ravioli & Egg Noodles (632 E 187th St), Cerini Coffee & Gifts (2334 Arthur Ave) and Arthur Cantina Wine & Liquor (2380 Arthur Ave).",
+      "event_location": "Arthur Avenue, Belmont, Bronx, NY 10458",
       "more_info": "official page: https://bronxlittleitaly.com/events/italian-panettone-tastings/"
     },
     {
       "event_id": 121,
       "event_date": "2026-12-05",
       "event_name": "Panettone Tastings on Arthur Avenue",
-      "event_desc": "Free tastings of handmade panettone with the baker from Pasticceria Lisita: Friday, Dec 4, 2026 at the Arthur Avenue Retail Market, then Saturday, Dec 5 at Borgatti's Ravioli & Egg Noodles, Cerini Coffee & Gifts and Arthur Cantina.",
-      "event_location": "Arthur Avenue Retail Market, 2344 Arthur Ave, Belmont, Bronx, NY 10458",
+      "event_desc": "Free tastings of handmade panettone with the baker from Pasticceria Lisita, two hours at each stop: Friday, Dec 4, 2026 at the Arthur Avenue Retail Market (2344 Arthur Ave), then Saturday, Dec 5 at Borgatti's Ravioli & Egg Noodles (632 E 187th St), Cerini Coffee & Gifts (2334 Arthur Ave) and Arthur Cantina Wine & Liquor (2380 Arthur Ave).",
+      "event_location": "Arthur Avenue, Belmont, Bronx, NY 10458",
       "more_info": "official page: https://bronxlittleitaly.com/events/italian-panettone-tastings/"
     },
     {
       "event_id": 122,
       "event_date": "2026-12-04",
       "event_name": "Parade on Rockaway and Hope Winter Village",
-      "event_desc": "Free three-day Christmas celebration in Jamaica, Queens, in its 12th year: a tree lighting on Friday, a parade along Rockaway Blvd from 130th to 143rd St on Saturday evening and a toy giveaway on Sunday, with food vendors and an artisan market.",
-      "event_location": "HopeNYC, 142-82 Rockaway Blvd, Jamaica, Queens, NY",
+      "event_desc": "Free three-day Christmas celebration in Jamaica, Queens, in its 12th year: a tree lighting on Friday, a parade along Rockaway Blvd from 130th to 143rd St on Saturday evening and a toy giveaway on Sunday, with food vendors and holiday shopping at the Hope Holiday Winter Village.",
+      "event_location": "HopeNYC, 142-82 Rockaway Blvd, Jamaica, Queens, NY 11436",
       "more_info": "official page: https://www.paradeonrockaway.com/"
     },
     {
       "event_id": 122,
       "event_date": "2026-12-05",
       "event_name": "Parade on Rockaway and Hope Winter Village",
-      "event_desc": "Free three-day Christmas celebration in Jamaica, Queens, in its 12th year: a tree lighting on Friday, a parade along Rockaway Blvd from 130th to 143rd St on Saturday evening and a toy giveaway on Sunday, with food vendors and an artisan market.",
-      "event_location": "HopeNYC, 142-82 Rockaway Blvd, Jamaica, Queens, NY",
+      "event_desc": "Free three-day Christmas celebration in Jamaica, Queens, in its 12th year: a tree lighting on Friday, a parade along Rockaway Blvd from 130th to 143rd St on Saturday evening and a toy giveaway on Sunday, with food vendors and holiday shopping at the Hope Holiday Winter Village.",
+      "event_location": "HopeNYC, 142-82 Rockaway Blvd, Jamaica, Queens, NY 11436",
       "more_info": "official page: https://www.paradeonrockaway.com/"
     },
     {
       "event_id": 122,
       "event_date": "2026-12-06",
       "event_name": "Parade on Rockaway and Hope Winter Village",
-      "event_desc": "Free three-day Christmas celebration in Jamaica, Queens, in its 12th year: a tree lighting on Friday, a parade along Rockaway Blvd from 130th to 143rd St on Saturday evening and a toy giveaway on Sunday, with food vendors and an artisan market.",
-      "event_location": "HopeNYC, 142-82 Rockaway Blvd, Jamaica, Queens, NY",
+      "event_desc": "Free three-day Christmas celebration in Jamaica, Queens, in its 12th year: a tree lighting on Friday, a parade along Rockaway Blvd from 130th to 143rd St on Saturday evening and a toy giveaway on Sunday, with food vendors and holiday shopping at the Hope Holiday Winter Village.",
+      "event_location": "HopeNYC, 142-82 Rockaway Blvd, Jamaica, Queens, NY 11436",
       "more_info": "official page: https://www.paradeonrockaway.com/"
     },
     {
       "event_id": 123,
       "event_date": "2026-12-04",
       "event_name": "Grand Army Plaza Menorah Lighting",
-      "event_desc": "Free hot latkes every night of Chanukah at the giant menorah lighting at Grand Army Plaza from Chabad of Park Slope, Dec 4 to 11, 2026. The Sunday, Dec 6 concert night is the biggest.",
+      "event_desc": "Free hot latkes every night of Chanukah at the giant menorah lighting at Grand Army Plaza from Chabad of Park Slope, Dec 4 to 11, 2026. Lighting times change nightly; on Sunday, Dec 6 a live concert starts at 4 PM before the 5 PM lighting.",
       "event_location": "Grand Army Plaza, Prospect Park, Brooklyn, NY 11238",
       "more_info": "official page: https://www.prospectpark.org/event/grand-army-plaza-menorah-lighting-3/2026-12-04/"
     },
@@ -2519,7 +2519,7 @@
       "event_id": 123,
       "event_date": "2026-12-06",
       "event_name": "Grand Army Plaza Menorah Lighting",
-      "event_desc": "Free hot latkes every night of Chanukah at the giant menorah lighting at Grand Army Plaza from Chabad of Park Slope, Dec 4 to 11, 2026. The Sunday, Dec 6 concert night is the biggest.",
+      "event_desc": "Free hot latkes every night of Chanukah at the giant menorah lighting at Grand Army Plaza from Chabad of Park Slope, Dec 4 to 11, 2026. Lighting times change nightly; on Sunday, Dec 6 a live concert starts at 4 PM before the 5 PM lighting.",
       "event_location": "Grand Army Plaza, Prospect Park, Brooklyn, NY 11238",
       "more_info": "official page: https://www.prospectpark.org/event/grand-army-plaza-menorah-lighting-3/2026-12-04/"
     },
@@ -2527,25 +2527,25 @@
       "event_id": 124,
       "event_date": "2026-12-05",
       "event_name": "Wallabout Wonderland Holiday Market",
-      "event_desc": "Free holiday market in the Duggal Greenhouse at the Brooklyn Navy Yard with dozens of local makers and a food court of Caribbean, soul food and seafood stalls. Saturday, Dec 5, 2026, 12:00 PM - 8:00 PM; RSVP on Eventbrite. Past vendors include Sassy's Fishcakes, Coco Bred and Miss Holly's Smokehouse.",
-      "event_location": "Duggal Greenhouse, Brooklyn Navy Yard, Brooklyn, NY 11205",
+      "event_desc": "Free holiday market in the Duggal Greenhouse at the Brooklyn Navy Yard with dozens of local makers and a food court of Caribbean, soul food and seafood stalls. Saturday, Dec 5, 2026, 12:00 PM - 8:00 PM; RSVP on Eventbrite, photo ID required. Food stalls include Downeast Lobstah, GG's Fish & Chips and Tresia's Catering.",
+      "event_location": "Duggal Greenhouse, Building 362, Brooklyn Navy Yard, Brooklyn, NY 11205",
       "more_info": "official page: https://www.brooklynnavyyard.org/events-exhibitions/holiday-market-2026/; eventbrite: https://www.eventbrite.com/e/9th-annual-wallabout-wonderland-holiday-market-tickets-2003980312059"
     },
     {
-      "event_id": 125,
-      "event_date": "2026-12-05",
-      "event_name": "Sunnyside Holiday Market",
-      "event_desc": "Free holiday market from Sunnyside Shines with local small businesses, baked goods and treats. Saturday and Sunday, Dec 5 and 6, 2026, 1:00 PM - 6:00 PM; the spot in Sunnyside is announced closer to the date.",
-      "event_location": "Sunnyside, Queens, NY",
-      "more_info": "official page: https://sunnysideshines.org/events/sunnyside-holiday-market-2026/"
+      "event_id": 116,
+      "event_date": "2026-11-29",
+      "event_name": "Holidays at the Park, Hudson Yards",
+      "event_desc": "Free outdoor holiday market at Bella Abzug Park with 80+ artists, makers and small businesses plus food vendors. Saturdays and Sundays through Dec 13, 2026, 12:00 PM - 5:00 PM, rain or shine. Food this year includes MUUN's mango sticky rice, Tangy Pop tanghulu and Tây Ninh Food.",
+      "event_location": "Bella Abzug Park, 524 W 34th St, Hudson Yards, New York, NY 10001",
+      "more_info": "official page: https://holidaysattheparknyc.com/"
     },
     {
-      "event_id": 125,
+      "event_id": 116,
       "event_date": "2026-12-06",
-      "event_name": "Sunnyside Holiday Market",
-      "event_desc": "Free holiday market from Sunnyside Shines with local small businesses, baked goods and treats. Saturday and Sunday, Dec 5 and 6, 2026, 1:00 PM - 6:00 PM; the spot in Sunnyside is announced closer to the date.",
-      "event_location": "Sunnyside, Queens, NY",
-      "more_info": "official page: https://sunnysideshines.org/events/sunnyside-holiday-market-2026/"
+      "event_name": "Holidays at the Park, Hudson Yards",
+      "event_desc": "Free outdoor holiday market at Bella Abzug Park with 80+ artists, makers and small businesses plus food vendors. Saturdays and Sundays through Dec 13, 2026, 12:00 PM - 5:00 PM, rain or shine. Food this year includes MUUN's mango sticky rice, Tangy Pop tanghulu and Tây Ninh Food.",
+      "event_location": "Bella Abzug Park, 524 W 34th St, Hudson Yards, New York, NY 10001",
+      "more_info": "official page: https://holidaysattheparknyc.com/"
     },
     {
       "event_id": 126,
@@ -2559,23 +2559,23 @@
       "event_id": 127,
       "event_date": "2026-12-12",
       "event_name": "Bazaar Kreyòl Holiday Marketplace",
-      "event_desc": "Free Haitian holiday marketplace at Haiti Cultural Exchange with Haitian makers and food and drink brands. Saturday and Sunday, Dec 12 and 13, 2026. Past vendors include Cantave de Saint Marc coffee, Pikliz Please and Se Lakay.",
+      "event_desc": "Free Haitian holiday marketplace at Haiti Cultural Exchange (free RSVP, optional donation) with a curated array of Haitian vendors, plus food, drinks and music. Saturday and Sunday, Dec 12 and 13, 2026, 12:00 PM - 8:00 PM. Past vendors include Cantave de Saint Marc coffee, Pikliz Please and Se Lakay.",
       "event_location": "Haiti Cultural Exchange, 35 Lafayette Ave, Fort Greene, Brooklyn, NY 11217",
-      "more_info": "official page: https://haiticulturalx.org/events/"
+      "more_info": "official page: https://haiticulturalx.org/event/bazaar-kreyol-holiday-marketplace-2/"
     },
     {
       "event_id": 127,
       "event_date": "2026-12-13",
       "event_name": "Bazaar Kreyòl Holiday Marketplace",
-      "event_desc": "Free Haitian holiday marketplace at Haiti Cultural Exchange with Haitian makers and food and drink brands. Saturday and Sunday, Dec 12 and 13, 2026. Past vendors include Cantave de Saint Marc coffee, Pikliz Please and Se Lakay.",
+      "event_desc": "Free Haitian holiday marketplace at Haiti Cultural Exchange (free RSVP, optional donation) with a curated array of Haitian vendors, plus food, drinks and music. Saturday and Sunday, Dec 12 and 13, 2026, 12:00 PM - 8:00 PM. Past vendors include Cantave de Saint Marc coffee, Pikliz Please and Se Lakay.",
       "event_location": "Haiti Cultural Exchange, 35 Lafayette Ave, Fort Greene, Brooklyn, NY 11217",
-      "more_info": "official page: https://haiticulturalx.org/events/"
+      "more_info": "official page: https://haiticulturalx.org/event/bazaar-kreyol-holiday-marketplace-2/"
     },
     {
       "event_id": 128,
       "event_date": "2026-12-13",
       "event_name": "Holidays with the Hawks",
-      "event_desc": "Free holiday festival at the Staten Island FerryHawks' ballpark with 50+ small businesses selling gifts, decorations and sweet treats. Sunday, Dec 13, 2026, 11:00 AM - 5:00 PM.",
+      "event_desc": "Free holiday festival at the Staten Island FerryHawks' ballpark with 50+ small businesses, food and drink stands from savory meals to sweet treats, Santa and live entertainment. Sunday, Dec 13, 2026, 11:00 AM - 5:00 PM; RSVP for free admission.",
       "event_location": "SIUH Community Park, 75 Richmond Terrace, St. George, Staten Island, NY 10301",
       "more_info": "official page: https://ferryhawks.com/event/holiday-with-the-hawks/"
     },
@@ -2583,7 +2583,7 @@
       "event_id": 129,
       "event_date": "2026-12-13",
       "event_name": "St. Nicholas Fair",
-      "event_desc": "Free Christmas market and cultural festival at a Russian Orthodox parish, with homemade food, sweets and baked goods from the parish sisterhood, folk dancing and music. Sunday, Dec 13, 2026, 11:00 AM - 4:00 PM.",
+      "event_desc": "Free Christmas market and cultural festival at a Russian Orthodox parish, with homemade food, sweets and baked goods from the parish sisterhood, folk dancing and music. Sunday, Dec 13, 2026, 11:00 AM - 4:00 PM; rain date Sunday, Dec 20.",
       "event_location": "Church of the Holy Myrrh-Bearing Women, 2527 Cropsey Ave, Brooklyn, NY 11214",
       "more_info": "eventbrite: https://www.eventbrite.com/e/st-nicholas-fair-a-christmas-market-cultural-festival-tickets-2005202830645"
     },
@@ -2591,8 +2591,8 @@
       "event_id": 130,
       "event_date": "2026-12-27",
       "event_name": "Tuna Cut Show at Japan Village",
-      "event_desc": "Free show where a Japan Village chef breaks down a whole tuna live, then fresh tuna cuts, handrolls and sashimi sets go on sale. Sunday, Dec 27, 2026, 2:00 PM - 4:00 PM.",
-      "event_location": "Japan Village, Industry City, 934 3rd Ave, Sunset Park, Brooklyn, NY 11232",
+      "event_desc": "Free show where a Japan Village chef breaks down a whole tuna live; stay afterward for fresh tuna cuts, handrolls and sashimi sets. Sunday, Dec 27, 2026, 2:00 PM - 4:00 PM.",
+      "event_location": "Japan Village, 2nd Floor Special Event Space, Industry City, 934 3rd Ave, Sunset Park, Brooklyn, NY 11232",
       "more_info": "eventbrite: https://www.eventbrite.com/e/tuna-cut-show-tickets-2005223066170"
     },
     {
@@ -2601,15 +2601,1175 @@
       "event_name": "Three Kings Day at Essex Market",
       "event_desc": "Free Three Kings Day celebration at Essex Market with bites from the market's vendors and toys for kids. Wednesday, Jan 6, 2027, 3:00 PM - 5:00 PM. In past years Chef Maria Bido of La Cocina de Loisaida cooked traditional holiday foods.",
       "event_location": "Essex Market, 88 Essex St, Lower East Side, New York, NY 10002",
-      "more_info": "official page: https://essexmarket.nyc/events/three-kings-day-celebration"
+      "more_info": "official page: https://www.essexmarket.nyc/events/three-kings-day-2027"
     },
     {
-      "event_id": 132,
-      "event_date": "2027-02-06",
-      "event_name": "Lunar New Year Firecracker Ceremony & Cultural Festival",
-      "event_desc": "Free Lunar New Year's Day celebration in Sara D. Roosevelt Park with firecrackers and cultural performances, from Better Chinatown. Saturday, Feb 6, 2027, 11:00 AM - 3:30 PM. No food booths are planned, so pair it with a meal in Chinatown.",
-      "event_location": "Sara D. Roosevelt Park at Grand St, Chinatown, New York, NY 10002",
-      "more_info": "official page: https://www.betterchinatown.com/"
+      "event_id": 116,
+      "event_date": "2026-12-13",
+      "event_name": "Holidays at the Park, Hudson Yards",
+      "event_desc": "Free outdoor holiday market at Bella Abzug Park with 80+ artists, makers and small businesses plus food vendors. Saturdays and Sundays through Dec 13, 2026, 12:00 PM - 5:00 PM, rain or shine. Food this year includes MUUN's mango sticky rice, Tangy Pop tanghulu and Tây Ninh Food.",
+      "event_location": "Bella Abzug Park, 524 W 34th St, Hudson Yards, New York, NY 10001",
+      "more_info": "official page: https://holidaysattheparknyc.com/"
+    },
+    {
+      "event_id": 117,
+      "event_date": "2026-11-29",
+      "event_name": "Welcome to Chinatown Holiday Market",
+      "event_desc": "Free holiday market of 50+ small business brands at the Welcome to Chinatown Hub, including makers of sauces, snacks, teas and pastries. Open Thursdays to Sundays through Dec 24, 2026: noon to 8 PM Fridays and Saturdays, noon to 6 PM Thursdays and Sundays. Food makers include Hoyehh Chili Oil, Homecoming Matcha and Hei Butter.",
+      "event_location": "Welcome to Chinatown Hub, 115 Bowery, Chinatown, New York, NY 10002",
+      "more_info": "official page: https://welcometochinatown.com/holiday-market-2026"
+    },
+    {
+      "event_id": 117,
+      "event_date": "2026-12-03",
+      "event_name": "Welcome to Chinatown Holiday Market",
+      "event_desc": "Free holiday market of 50+ small business brands at the Welcome to Chinatown Hub, including makers of sauces, snacks, teas and pastries. Open Thursdays to Sundays through Dec 24, 2026: noon to 8 PM Fridays and Saturdays, noon to 6 PM Thursdays and Sundays. Food makers include Hoyehh Chili Oil, Homecoming Matcha and Hei Butter.",
+      "event_location": "Welcome to Chinatown Hub, 115 Bowery, Chinatown, New York, NY 10002",
+      "more_info": "official page: https://welcometochinatown.com/holiday-market-2026"
+    },
+    {
+      "event_id": 117,
+      "event_date": "2026-12-04",
+      "event_name": "Welcome to Chinatown Holiday Market",
+      "event_desc": "Free holiday market of 50+ small business brands at the Welcome to Chinatown Hub, including makers of sauces, snacks, teas and pastries. Open Thursdays to Sundays through Dec 24, 2026: noon to 8 PM Fridays and Saturdays, noon to 6 PM Thursdays and Sundays. Food makers include Hoyehh Chili Oil, Homecoming Matcha and Hei Butter.",
+      "event_location": "Welcome to Chinatown Hub, 115 Bowery, Chinatown, New York, NY 10002",
+      "more_info": "official page: https://welcometochinatown.com/holiday-market-2026"
+    },
+    {
+      "event_id": 117,
+      "event_date": "2026-12-06",
+      "event_name": "Welcome to Chinatown Holiday Market",
+      "event_desc": "Free holiday market of 50+ small business brands at the Welcome to Chinatown Hub, including makers of sauces, snacks, teas and pastries. Open Thursdays to Sundays through Dec 24, 2026: noon to 8 PM Fridays and Saturdays, noon to 6 PM Thursdays and Sundays. Food makers include Hoyehh Chili Oil, Homecoming Matcha and Hei Butter.",
+      "event_location": "Welcome to Chinatown Hub, 115 Bowery, Chinatown, New York, NY 10002",
+      "more_info": "official page: https://welcometochinatown.com/holiday-market-2026"
+    },
+    {
+      "event_id": 117,
+      "event_date": "2026-12-10",
+      "event_name": "Welcome to Chinatown Holiday Market",
+      "event_desc": "Free holiday market of 50+ small business brands at the Welcome to Chinatown Hub, including makers of sauces, snacks, teas and pastries. Open Thursdays to Sundays through Dec 24, 2026: noon to 8 PM Fridays and Saturdays, noon to 6 PM Thursdays and Sundays. Food makers include Hoyehh Chili Oil, Homecoming Matcha and Hei Butter.",
+      "event_location": "Welcome to Chinatown Hub, 115 Bowery, Chinatown, New York, NY 10002",
+      "more_info": "official page: https://welcometochinatown.com/holiday-market-2026"
+    },
+    {
+      "event_id": 117,
+      "event_date": "2026-12-11",
+      "event_name": "Welcome to Chinatown Holiday Market",
+      "event_desc": "Free holiday market of 50+ small business brands at the Welcome to Chinatown Hub, including makers of sauces, snacks, teas and pastries. Open Thursdays to Sundays through Dec 24, 2026: noon to 8 PM Fridays and Saturdays, noon to 6 PM Thursdays and Sundays. Food makers include Hoyehh Chili Oil, Homecoming Matcha and Hei Butter.",
+      "event_location": "Welcome to Chinatown Hub, 115 Bowery, Chinatown, New York, NY 10002",
+      "more_info": "official page: https://welcometochinatown.com/holiday-market-2026"
+    },
+    {
+      "event_id": 117,
+      "event_date": "2026-12-13",
+      "event_name": "Welcome to Chinatown Holiday Market",
+      "event_desc": "Free holiday market of 50+ small business brands at the Welcome to Chinatown Hub, including makers of sauces, snacks, teas and pastries. Open Thursdays to Sundays through Dec 24, 2026: noon to 8 PM Fridays and Saturdays, noon to 6 PM Thursdays and Sundays. Food makers include Hoyehh Chili Oil, Homecoming Matcha and Hei Butter.",
+      "event_location": "Welcome to Chinatown Hub, 115 Bowery, Chinatown, New York, NY 10002",
+      "more_info": "official page: https://welcometochinatown.com/holiday-market-2026"
+    },
+    {
+      "event_id": 117,
+      "event_date": "2026-12-17",
+      "event_name": "Welcome to Chinatown Holiday Market",
+      "event_desc": "Free holiday market of 50+ small business brands at the Welcome to Chinatown Hub, including makers of sauces, snacks, teas and pastries. Open Thursdays to Sundays through Dec 24, 2026: noon to 8 PM Fridays and Saturdays, noon to 6 PM Thursdays and Sundays. Food makers include Hoyehh Chili Oil, Homecoming Matcha and Hei Butter.",
+      "event_location": "Welcome to Chinatown Hub, 115 Bowery, Chinatown, New York, NY 10002",
+      "more_info": "official page: https://welcometochinatown.com/holiday-market-2026"
+    },
+    {
+      "event_id": 117,
+      "event_date": "2026-12-18",
+      "event_name": "Welcome to Chinatown Holiday Market",
+      "event_desc": "Free holiday market of 50+ small business brands at the Welcome to Chinatown Hub, including makers of sauces, snacks, teas and pastries. Open Thursdays to Sundays through Dec 24, 2026: noon to 8 PM Fridays and Saturdays, noon to 6 PM Thursdays and Sundays. Food makers include Hoyehh Chili Oil, Homecoming Matcha and Hei Butter.",
+      "event_location": "Welcome to Chinatown Hub, 115 Bowery, Chinatown, New York, NY 10002",
+      "more_info": "official page: https://welcometochinatown.com/holiday-market-2026"
+    },
+    {
+      "event_id": 117,
+      "event_date": "2026-12-20",
+      "event_name": "Welcome to Chinatown Holiday Market",
+      "event_desc": "Free holiday market of 50+ small business brands at the Welcome to Chinatown Hub, including makers of sauces, snacks, teas and pastries. Open Thursdays to Sundays through Dec 24, 2026: noon to 8 PM Fridays and Saturdays, noon to 6 PM Thursdays and Sundays. Food makers include Hoyehh Chili Oil, Homecoming Matcha and Hei Butter.",
+      "event_location": "Welcome to Chinatown Hub, 115 Bowery, Chinatown, New York, NY 10002",
+      "more_info": "official page: https://welcometochinatown.com/holiday-market-2026"
+    },
+    {
+      "event_id": 117,
+      "event_date": "2026-12-24",
+      "event_name": "Welcome to Chinatown Holiday Market",
+      "event_desc": "Free holiday market of 50+ small business brands at the Welcome to Chinatown Hub, including makers of sauces, snacks, teas and pastries. Open Thursdays to Sundays through Dec 24, 2026: noon to 8 PM Fridays and Saturdays, noon to 6 PM Thursdays and Sundays. Food makers include Hoyehh Chili Oil, Homecoming Matcha and Hei Butter.",
+      "event_location": "Welcome to Chinatown Hub, 115 Bowery, Chinatown, New York, NY 10002",
+      "more_info": "official page: https://welcometochinatown.com/holiday-market-2026"
+    },
+    {
+      "event_id": 118,
+      "event_date": "2026-11-29",
+      "event_name": "Union Square Holiday Market",
+      "event_desc": "Free open-air holiday market from Urbanspace with about 180 booths, 44 of them food and drink. Open daily through Dec 24, 2026: 11 AM to 8 PM Sundays to Wednesdays, 11 AM to 9 PM Thursdays and Fridays, 10 AM to 9 PM Saturdays. Food stalls include Angry Archie's lobster rolls, Destination Dumplings and Wafels & Dinges.",
+      "event_location": "Union Square Park, 14th St and Broadway, New York, NY 10003",
+      "more_info": "official page: https://urbanspacemarkets.com/pages/union-square"
+    },
+    {
+      "event_id": 118,
+      "event_date": "2026-11-30",
+      "event_name": "Union Square Holiday Market",
+      "event_desc": "Free open-air holiday market from Urbanspace with about 180 booths, 44 of them food and drink. Open daily through Dec 24, 2026: 11 AM to 8 PM Sundays to Wednesdays, 11 AM to 9 PM Thursdays and Fridays, 10 AM to 9 PM Saturdays. Food stalls include Angry Archie's lobster rolls, Destination Dumplings and Wafels & Dinges.",
+      "event_location": "Union Square Park, 14th St and Broadway, New York, NY 10003",
+      "more_info": "official page: https://urbanspacemarkets.com/pages/union-square"
+    },
+    {
+      "event_id": 118,
+      "event_date": "2026-12-01",
+      "event_name": "Union Square Holiday Market",
+      "event_desc": "Free open-air holiday market from Urbanspace with about 180 booths, 44 of them food and drink. Open daily through Dec 24, 2026: 11 AM to 8 PM Sundays to Wednesdays, 11 AM to 9 PM Thursdays and Fridays, 10 AM to 9 PM Saturdays. Food stalls include Angry Archie's lobster rolls, Destination Dumplings and Wafels & Dinges.",
+      "event_location": "Union Square Park, 14th St and Broadway, New York, NY 10003",
+      "more_info": "official page: https://urbanspacemarkets.com/pages/union-square"
+    },
+    {
+      "event_id": 118,
+      "event_date": "2026-12-02",
+      "event_name": "Union Square Holiday Market",
+      "event_desc": "Free open-air holiday market from Urbanspace with about 180 booths, 44 of them food and drink. Open daily through Dec 24, 2026: 11 AM to 8 PM Sundays to Wednesdays, 11 AM to 9 PM Thursdays and Fridays, 10 AM to 9 PM Saturdays. Food stalls include Angry Archie's lobster rolls, Destination Dumplings and Wafels & Dinges.",
+      "event_location": "Union Square Park, 14th St and Broadway, New York, NY 10003",
+      "more_info": "official page: https://urbanspacemarkets.com/pages/union-square"
+    },
+    {
+      "event_id": 118,
+      "event_date": "2026-12-03",
+      "event_name": "Union Square Holiday Market",
+      "event_desc": "Free open-air holiday market from Urbanspace with about 180 booths, 44 of them food and drink. Open daily through Dec 24, 2026: 11 AM to 8 PM Sundays to Wednesdays, 11 AM to 9 PM Thursdays and Fridays, 10 AM to 9 PM Saturdays. Food stalls include Angry Archie's lobster rolls, Destination Dumplings and Wafels & Dinges.",
+      "event_location": "Union Square Park, 14th St and Broadway, New York, NY 10003",
+      "more_info": "official page: https://urbanspacemarkets.com/pages/union-square"
+    },
+    {
+      "event_id": 118,
+      "event_date": "2026-12-04",
+      "event_name": "Union Square Holiday Market",
+      "event_desc": "Free open-air holiday market from Urbanspace with about 180 booths, 44 of them food and drink. Open daily through Dec 24, 2026: 11 AM to 8 PM Sundays to Wednesdays, 11 AM to 9 PM Thursdays and Fridays, 10 AM to 9 PM Saturdays. Food stalls include Angry Archie's lobster rolls, Destination Dumplings and Wafels & Dinges.",
+      "event_location": "Union Square Park, 14th St and Broadway, New York, NY 10003",
+      "more_info": "official page: https://urbanspacemarkets.com/pages/union-square"
+    },
+    {
+      "event_id": 118,
+      "event_date": "2026-12-06",
+      "event_name": "Union Square Holiday Market",
+      "event_desc": "Free open-air holiday market from Urbanspace with about 180 booths, 44 of them food and drink. Open daily through Dec 24, 2026: 11 AM to 8 PM Sundays to Wednesdays, 11 AM to 9 PM Thursdays and Fridays, 10 AM to 9 PM Saturdays. Food stalls include Angry Archie's lobster rolls, Destination Dumplings and Wafels & Dinges.",
+      "event_location": "Union Square Park, 14th St and Broadway, New York, NY 10003",
+      "more_info": "official page: https://urbanspacemarkets.com/pages/union-square"
+    },
+    {
+      "event_id": 118,
+      "event_date": "2026-12-07",
+      "event_name": "Union Square Holiday Market",
+      "event_desc": "Free open-air holiday market from Urbanspace with about 180 booths, 44 of them food and drink. Open daily through Dec 24, 2026: 11 AM to 8 PM Sundays to Wednesdays, 11 AM to 9 PM Thursdays and Fridays, 10 AM to 9 PM Saturdays. Food stalls include Angry Archie's lobster rolls, Destination Dumplings and Wafels & Dinges.",
+      "event_location": "Union Square Park, 14th St and Broadway, New York, NY 10003",
+      "more_info": "official page: https://urbanspacemarkets.com/pages/union-square"
+    },
+    {
+      "event_id": 118,
+      "event_date": "2026-12-08",
+      "event_name": "Union Square Holiday Market",
+      "event_desc": "Free open-air holiday market from Urbanspace with about 180 booths, 44 of them food and drink. Open daily through Dec 24, 2026: 11 AM to 8 PM Sundays to Wednesdays, 11 AM to 9 PM Thursdays and Fridays, 10 AM to 9 PM Saturdays. Food stalls include Angry Archie's lobster rolls, Destination Dumplings and Wafels & Dinges.",
+      "event_location": "Union Square Park, 14th St and Broadway, New York, NY 10003",
+      "more_info": "official page: https://urbanspacemarkets.com/pages/union-square"
+    },
+    {
+      "event_id": 118,
+      "event_date": "2026-12-09",
+      "event_name": "Union Square Holiday Market",
+      "event_desc": "Free open-air holiday market from Urbanspace with about 180 booths, 44 of them food and drink. Open daily through Dec 24, 2026: 11 AM to 8 PM Sundays to Wednesdays, 11 AM to 9 PM Thursdays and Fridays, 10 AM to 9 PM Saturdays. Food stalls include Angry Archie's lobster rolls, Destination Dumplings and Wafels & Dinges.",
+      "event_location": "Union Square Park, 14th St and Broadway, New York, NY 10003",
+      "more_info": "official page: https://urbanspacemarkets.com/pages/union-square"
+    },
+    {
+      "event_id": 118,
+      "event_date": "2026-12-10",
+      "event_name": "Union Square Holiday Market",
+      "event_desc": "Free open-air holiday market from Urbanspace with about 180 booths, 44 of them food and drink. Open daily through Dec 24, 2026: 11 AM to 8 PM Sundays to Wednesdays, 11 AM to 9 PM Thursdays and Fridays, 10 AM to 9 PM Saturdays. Food stalls include Angry Archie's lobster rolls, Destination Dumplings and Wafels & Dinges.",
+      "event_location": "Union Square Park, 14th St and Broadway, New York, NY 10003",
+      "more_info": "official page: https://urbanspacemarkets.com/pages/union-square"
+    },
+    {
+      "event_id": 118,
+      "event_date": "2026-12-11",
+      "event_name": "Union Square Holiday Market",
+      "event_desc": "Free open-air holiday market from Urbanspace with about 180 booths, 44 of them food and drink. Open daily through Dec 24, 2026: 11 AM to 8 PM Sundays to Wednesdays, 11 AM to 9 PM Thursdays and Fridays, 10 AM to 9 PM Saturdays. Food stalls include Angry Archie's lobster rolls, Destination Dumplings and Wafels & Dinges.",
+      "event_location": "Union Square Park, 14th St and Broadway, New York, NY 10003",
+      "more_info": "official page: https://urbanspacemarkets.com/pages/union-square"
+    },
+    {
+      "event_id": 118,
+      "event_date": "2026-12-13",
+      "event_name": "Union Square Holiday Market",
+      "event_desc": "Free open-air holiday market from Urbanspace with about 180 booths, 44 of them food and drink. Open daily through Dec 24, 2026: 11 AM to 8 PM Sundays to Wednesdays, 11 AM to 9 PM Thursdays and Fridays, 10 AM to 9 PM Saturdays. Food stalls include Angry Archie's lobster rolls, Destination Dumplings and Wafels & Dinges.",
+      "event_location": "Union Square Park, 14th St and Broadway, New York, NY 10003",
+      "more_info": "official page: https://urbanspacemarkets.com/pages/union-square"
+    },
+    {
+      "event_id": 118,
+      "event_date": "2026-12-14",
+      "event_name": "Union Square Holiday Market",
+      "event_desc": "Free open-air holiday market from Urbanspace with about 180 booths, 44 of them food and drink. Open daily through Dec 24, 2026: 11 AM to 8 PM Sundays to Wednesdays, 11 AM to 9 PM Thursdays and Fridays, 10 AM to 9 PM Saturdays. Food stalls include Angry Archie's lobster rolls, Destination Dumplings and Wafels & Dinges.",
+      "event_location": "Union Square Park, 14th St and Broadway, New York, NY 10003",
+      "more_info": "official page: https://urbanspacemarkets.com/pages/union-square"
+    },
+    {
+      "event_id": 118,
+      "event_date": "2026-12-15",
+      "event_name": "Union Square Holiday Market",
+      "event_desc": "Free open-air holiday market from Urbanspace with about 180 booths, 44 of them food and drink. Open daily through Dec 24, 2026: 11 AM to 8 PM Sundays to Wednesdays, 11 AM to 9 PM Thursdays and Fridays, 10 AM to 9 PM Saturdays. Food stalls include Angry Archie's lobster rolls, Destination Dumplings and Wafels & Dinges.",
+      "event_location": "Union Square Park, 14th St and Broadway, New York, NY 10003",
+      "more_info": "official page: https://urbanspacemarkets.com/pages/union-square"
+    },
+    {
+      "event_id": 118,
+      "event_date": "2026-12-16",
+      "event_name": "Union Square Holiday Market",
+      "event_desc": "Free open-air holiday market from Urbanspace with about 180 booths, 44 of them food and drink. Open daily through Dec 24, 2026: 11 AM to 8 PM Sundays to Wednesdays, 11 AM to 9 PM Thursdays and Fridays, 10 AM to 9 PM Saturdays. Food stalls include Angry Archie's lobster rolls, Destination Dumplings and Wafels & Dinges.",
+      "event_location": "Union Square Park, 14th St and Broadway, New York, NY 10003",
+      "more_info": "official page: https://urbanspacemarkets.com/pages/union-square"
+    },
+    {
+      "event_id": 118,
+      "event_date": "2026-12-17",
+      "event_name": "Union Square Holiday Market",
+      "event_desc": "Free open-air holiday market from Urbanspace with about 180 booths, 44 of them food and drink. Open daily through Dec 24, 2026: 11 AM to 8 PM Sundays to Wednesdays, 11 AM to 9 PM Thursdays and Fridays, 10 AM to 9 PM Saturdays. Food stalls include Angry Archie's lobster rolls, Destination Dumplings and Wafels & Dinges.",
+      "event_location": "Union Square Park, 14th St and Broadway, New York, NY 10003",
+      "more_info": "official page: https://urbanspacemarkets.com/pages/union-square"
+    },
+    {
+      "event_id": 118,
+      "event_date": "2026-12-18",
+      "event_name": "Union Square Holiday Market",
+      "event_desc": "Free open-air holiday market from Urbanspace with about 180 booths, 44 of them food and drink. Open daily through Dec 24, 2026: 11 AM to 8 PM Sundays to Wednesdays, 11 AM to 9 PM Thursdays and Fridays, 10 AM to 9 PM Saturdays. Food stalls include Angry Archie's lobster rolls, Destination Dumplings and Wafels & Dinges.",
+      "event_location": "Union Square Park, 14th St and Broadway, New York, NY 10003",
+      "more_info": "official page: https://urbanspacemarkets.com/pages/union-square"
+    },
+    {
+      "event_id": 118,
+      "event_date": "2026-12-20",
+      "event_name": "Union Square Holiday Market",
+      "event_desc": "Free open-air holiday market from Urbanspace with about 180 booths, 44 of them food and drink. Open daily through Dec 24, 2026: 11 AM to 8 PM Sundays to Wednesdays, 11 AM to 9 PM Thursdays and Fridays, 10 AM to 9 PM Saturdays. Food stalls include Angry Archie's lobster rolls, Destination Dumplings and Wafels & Dinges.",
+      "event_location": "Union Square Park, 14th St and Broadway, New York, NY 10003",
+      "more_info": "official page: https://urbanspacemarkets.com/pages/union-square"
+    },
+    {
+      "event_id": 118,
+      "event_date": "2026-12-21",
+      "event_name": "Union Square Holiday Market",
+      "event_desc": "Free open-air holiday market from Urbanspace with about 180 booths, 44 of them food and drink. Open daily through Dec 24, 2026: 11 AM to 8 PM Sundays to Wednesdays, 11 AM to 9 PM Thursdays and Fridays, 10 AM to 9 PM Saturdays. Food stalls include Angry Archie's lobster rolls, Destination Dumplings and Wafels & Dinges.",
+      "event_location": "Union Square Park, 14th St and Broadway, New York, NY 10003",
+      "more_info": "official page: https://urbanspacemarkets.com/pages/union-square"
+    },
+    {
+      "event_id": 118,
+      "event_date": "2026-12-22",
+      "event_name": "Union Square Holiday Market",
+      "event_desc": "Free open-air holiday market from Urbanspace with about 180 booths, 44 of them food and drink. Open daily through Dec 24, 2026: 11 AM to 8 PM Sundays to Wednesdays, 11 AM to 9 PM Thursdays and Fridays, 10 AM to 9 PM Saturdays. Food stalls include Angry Archie's lobster rolls, Destination Dumplings and Wafels & Dinges.",
+      "event_location": "Union Square Park, 14th St and Broadway, New York, NY 10003",
+      "more_info": "official page: https://urbanspacemarkets.com/pages/union-square"
+    },
+    {
+      "event_id": 118,
+      "event_date": "2026-12-23",
+      "event_name": "Union Square Holiday Market",
+      "event_desc": "Free open-air holiday market from Urbanspace with about 180 booths, 44 of them food and drink. Open daily through Dec 24, 2026: 11 AM to 8 PM Sundays to Wednesdays, 11 AM to 9 PM Thursdays and Fridays, 10 AM to 9 PM Saturdays. Food stalls include Angry Archie's lobster rolls, Destination Dumplings and Wafels & Dinges.",
+      "event_location": "Union Square Park, 14th St and Broadway, New York, NY 10003",
+      "more_info": "official page: https://urbanspacemarkets.com/pages/union-square"
+    },
+    {
+      "event_id": 118,
+      "event_date": "2026-12-24",
+      "event_name": "Union Square Holiday Market",
+      "event_desc": "Free open-air holiday market from Urbanspace with about 180 booths, 44 of them food and drink. Open daily through Dec 24, 2026: 11 AM to 8 PM Sundays to Wednesdays, 11 AM to 9 PM Thursdays and Fridays, 10 AM to 9 PM Saturdays. Food stalls include Angry Archie's lobster rolls, Destination Dumplings and Wafels & Dinges.",
+      "event_location": "Union Square Park, 14th St and Broadway, New York, NY 10003",
+      "more_info": "official page: https://urbanspacemarkets.com/pages/union-square"
+    },
+    {
+      "event_id": 119,
+      "event_date": "2026-12-01",
+      "event_name": "Columbus Circle Holiday Market",
+      "event_desc": "Free holiday market from Urbanspace at the southwest corner of Central Park, with 129 booths, 31 of them food and drink. Open daily Dec 1 to 31, 2026; it closed on Christmas Day in 2025. Food stalls include Menya Jiro ramen, D'Abruzzo NYC lamb skewers and Fondue Baguette.",
+      "event_location": "Columbus Circle, 59th St and Central Park West, New York, NY 10023",
+      "more_info": "official page: https://urbanspacemarkets.com/pages/columbus-circle"
+    },
+    {
+      "event_id": 119,
+      "event_date": "2026-12-02",
+      "event_name": "Columbus Circle Holiday Market",
+      "event_desc": "Free holiday market from Urbanspace at the southwest corner of Central Park, with 129 booths, 31 of them food and drink. Open daily Dec 1 to 31, 2026; it closed on Christmas Day in 2025. Food stalls include Menya Jiro ramen, D'Abruzzo NYC lamb skewers and Fondue Baguette.",
+      "event_location": "Columbus Circle, 59th St and Central Park West, New York, NY 10023",
+      "more_info": "official page: https://urbanspacemarkets.com/pages/columbus-circle"
+    },
+    {
+      "event_id": 119,
+      "event_date": "2026-12-03",
+      "event_name": "Columbus Circle Holiday Market",
+      "event_desc": "Free holiday market from Urbanspace at the southwest corner of Central Park, with 129 booths, 31 of them food and drink. Open daily Dec 1 to 31, 2026; it closed on Christmas Day in 2025. Food stalls include Menya Jiro ramen, D'Abruzzo NYC lamb skewers and Fondue Baguette.",
+      "event_location": "Columbus Circle, 59th St and Central Park West, New York, NY 10023",
+      "more_info": "official page: https://urbanspacemarkets.com/pages/columbus-circle"
+    },
+    {
+      "event_id": 119,
+      "event_date": "2026-12-04",
+      "event_name": "Columbus Circle Holiday Market",
+      "event_desc": "Free holiday market from Urbanspace at the southwest corner of Central Park, with 129 booths, 31 of them food and drink. Open daily Dec 1 to 31, 2026; it closed on Christmas Day in 2025. Food stalls include Menya Jiro ramen, D'Abruzzo NYC lamb skewers and Fondue Baguette.",
+      "event_location": "Columbus Circle, 59th St and Central Park West, New York, NY 10023",
+      "more_info": "official page: https://urbanspacemarkets.com/pages/columbus-circle"
+    },
+    {
+      "event_id": 119,
+      "event_date": "2026-12-06",
+      "event_name": "Columbus Circle Holiday Market",
+      "event_desc": "Free holiday market from Urbanspace at the southwest corner of Central Park, with 129 booths, 31 of them food and drink. Open daily Dec 1 to 31, 2026; it closed on Christmas Day in 2025. Food stalls include Menya Jiro ramen, D'Abruzzo NYC lamb skewers and Fondue Baguette.",
+      "event_location": "Columbus Circle, 59th St and Central Park West, New York, NY 10023",
+      "more_info": "official page: https://urbanspacemarkets.com/pages/columbus-circle"
+    },
+    {
+      "event_id": 119,
+      "event_date": "2026-12-07",
+      "event_name": "Columbus Circle Holiday Market",
+      "event_desc": "Free holiday market from Urbanspace at the southwest corner of Central Park, with 129 booths, 31 of them food and drink. Open daily Dec 1 to 31, 2026; it closed on Christmas Day in 2025. Food stalls include Menya Jiro ramen, D'Abruzzo NYC lamb skewers and Fondue Baguette.",
+      "event_location": "Columbus Circle, 59th St and Central Park West, New York, NY 10023",
+      "more_info": "official page: https://urbanspacemarkets.com/pages/columbus-circle"
+    },
+    {
+      "event_id": 119,
+      "event_date": "2026-12-08",
+      "event_name": "Columbus Circle Holiday Market",
+      "event_desc": "Free holiday market from Urbanspace at the southwest corner of Central Park, with 129 booths, 31 of them food and drink. Open daily Dec 1 to 31, 2026; it closed on Christmas Day in 2025. Food stalls include Menya Jiro ramen, D'Abruzzo NYC lamb skewers and Fondue Baguette.",
+      "event_location": "Columbus Circle, 59th St and Central Park West, New York, NY 10023",
+      "more_info": "official page: https://urbanspacemarkets.com/pages/columbus-circle"
+    },
+    {
+      "event_id": 119,
+      "event_date": "2026-12-09",
+      "event_name": "Columbus Circle Holiday Market",
+      "event_desc": "Free holiday market from Urbanspace at the southwest corner of Central Park, with 129 booths, 31 of them food and drink. Open daily Dec 1 to 31, 2026; it closed on Christmas Day in 2025. Food stalls include Menya Jiro ramen, D'Abruzzo NYC lamb skewers and Fondue Baguette.",
+      "event_location": "Columbus Circle, 59th St and Central Park West, New York, NY 10023",
+      "more_info": "official page: https://urbanspacemarkets.com/pages/columbus-circle"
+    },
+    {
+      "event_id": 119,
+      "event_date": "2026-12-10",
+      "event_name": "Columbus Circle Holiday Market",
+      "event_desc": "Free holiday market from Urbanspace at the southwest corner of Central Park, with 129 booths, 31 of them food and drink. Open daily Dec 1 to 31, 2026; it closed on Christmas Day in 2025. Food stalls include Menya Jiro ramen, D'Abruzzo NYC lamb skewers and Fondue Baguette.",
+      "event_location": "Columbus Circle, 59th St and Central Park West, New York, NY 10023",
+      "more_info": "official page: https://urbanspacemarkets.com/pages/columbus-circle"
+    },
+    {
+      "event_id": 119,
+      "event_date": "2026-12-11",
+      "event_name": "Columbus Circle Holiday Market",
+      "event_desc": "Free holiday market from Urbanspace at the southwest corner of Central Park, with 129 booths, 31 of them food and drink. Open daily Dec 1 to 31, 2026; it closed on Christmas Day in 2025. Food stalls include Menya Jiro ramen, D'Abruzzo NYC lamb skewers and Fondue Baguette.",
+      "event_location": "Columbus Circle, 59th St and Central Park West, New York, NY 10023",
+      "more_info": "official page: https://urbanspacemarkets.com/pages/columbus-circle"
+    },
+    {
+      "event_id": 119,
+      "event_date": "2026-12-13",
+      "event_name": "Columbus Circle Holiday Market",
+      "event_desc": "Free holiday market from Urbanspace at the southwest corner of Central Park, with 129 booths, 31 of them food and drink. Open daily Dec 1 to 31, 2026; it closed on Christmas Day in 2025. Food stalls include Menya Jiro ramen, D'Abruzzo NYC lamb skewers and Fondue Baguette.",
+      "event_location": "Columbus Circle, 59th St and Central Park West, New York, NY 10023",
+      "more_info": "official page: https://urbanspacemarkets.com/pages/columbus-circle"
+    },
+    {
+      "event_id": 119,
+      "event_date": "2026-12-14",
+      "event_name": "Columbus Circle Holiday Market",
+      "event_desc": "Free holiday market from Urbanspace at the southwest corner of Central Park, with 129 booths, 31 of them food and drink. Open daily Dec 1 to 31, 2026; it closed on Christmas Day in 2025. Food stalls include Menya Jiro ramen, D'Abruzzo NYC lamb skewers and Fondue Baguette.",
+      "event_location": "Columbus Circle, 59th St and Central Park West, New York, NY 10023",
+      "more_info": "official page: https://urbanspacemarkets.com/pages/columbus-circle"
+    },
+    {
+      "event_id": 119,
+      "event_date": "2026-12-15",
+      "event_name": "Columbus Circle Holiday Market",
+      "event_desc": "Free holiday market from Urbanspace at the southwest corner of Central Park, with 129 booths, 31 of them food and drink. Open daily Dec 1 to 31, 2026; it closed on Christmas Day in 2025. Food stalls include Menya Jiro ramen, D'Abruzzo NYC lamb skewers and Fondue Baguette.",
+      "event_location": "Columbus Circle, 59th St and Central Park West, New York, NY 10023",
+      "more_info": "official page: https://urbanspacemarkets.com/pages/columbus-circle"
+    },
+    {
+      "event_id": 119,
+      "event_date": "2026-12-16",
+      "event_name": "Columbus Circle Holiday Market",
+      "event_desc": "Free holiday market from Urbanspace at the southwest corner of Central Park, with 129 booths, 31 of them food and drink. Open daily Dec 1 to 31, 2026; it closed on Christmas Day in 2025. Food stalls include Menya Jiro ramen, D'Abruzzo NYC lamb skewers and Fondue Baguette.",
+      "event_location": "Columbus Circle, 59th St and Central Park West, New York, NY 10023",
+      "more_info": "official page: https://urbanspacemarkets.com/pages/columbus-circle"
+    },
+    {
+      "event_id": 119,
+      "event_date": "2026-12-17",
+      "event_name": "Columbus Circle Holiday Market",
+      "event_desc": "Free holiday market from Urbanspace at the southwest corner of Central Park, with 129 booths, 31 of them food and drink. Open daily Dec 1 to 31, 2026; it closed on Christmas Day in 2025. Food stalls include Menya Jiro ramen, D'Abruzzo NYC lamb skewers and Fondue Baguette.",
+      "event_location": "Columbus Circle, 59th St and Central Park West, New York, NY 10023",
+      "more_info": "official page: https://urbanspacemarkets.com/pages/columbus-circle"
+    },
+    {
+      "event_id": 119,
+      "event_date": "2026-12-18",
+      "event_name": "Columbus Circle Holiday Market",
+      "event_desc": "Free holiday market from Urbanspace at the southwest corner of Central Park, with 129 booths, 31 of them food and drink. Open daily Dec 1 to 31, 2026; it closed on Christmas Day in 2025. Food stalls include Menya Jiro ramen, D'Abruzzo NYC lamb skewers and Fondue Baguette.",
+      "event_location": "Columbus Circle, 59th St and Central Park West, New York, NY 10023",
+      "more_info": "official page: https://urbanspacemarkets.com/pages/columbus-circle"
+    },
+    {
+      "event_id": 119,
+      "event_date": "2026-12-20",
+      "event_name": "Columbus Circle Holiday Market",
+      "event_desc": "Free holiday market from Urbanspace at the southwest corner of Central Park, with 129 booths, 31 of them food and drink. Open daily Dec 1 to 31, 2026; it closed on Christmas Day in 2025. Food stalls include Menya Jiro ramen, D'Abruzzo NYC lamb skewers and Fondue Baguette.",
+      "event_location": "Columbus Circle, 59th St and Central Park West, New York, NY 10023",
+      "more_info": "official page: https://urbanspacemarkets.com/pages/columbus-circle"
+    },
+    {
+      "event_id": 119,
+      "event_date": "2026-12-21",
+      "event_name": "Columbus Circle Holiday Market",
+      "event_desc": "Free holiday market from Urbanspace at the southwest corner of Central Park, with 129 booths, 31 of them food and drink. Open daily Dec 1 to 31, 2026; it closed on Christmas Day in 2025. Food stalls include Menya Jiro ramen, D'Abruzzo NYC lamb skewers and Fondue Baguette.",
+      "event_location": "Columbus Circle, 59th St and Central Park West, New York, NY 10023",
+      "more_info": "official page: https://urbanspacemarkets.com/pages/columbus-circle"
+    },
+    {
+      "event_id": 119,
+      "event_date": "2026-12-22",
+      "event_name": "Columbus Circle Holiday Market",
+      "event_desc": "Free holiday market from Urbanspace at the southwest corner of Central Park, with 129 booths, 31 of them food and drink. Open daily Dec 1 to 31, 2026; it closed on Christmas Day in 2025. Food stalls include Menya Jiro ramen, D'Abruzzo NYC lamb skewers and Fondue Baguette.",
+      "event_location": "Columbus Circle, 59th St and Central Park West, New York, NY 10023",
+      "more_info": "official page: https://urbanspacemarkets.com/pages/columbus-circle"
+    },
+    {
+      "event_id": 119,
+      "event_date": "2026-12-23",
+      "event_name": "Columbus Circle Holiday Market",
+      "event_desc": "Free holiday market from Urbanspace at the southwest corner of Central Park, with 129 booths, 31 of them food and drink. Open daily Dec 1 to 31, 2026; it closed on Christmas Day in 2025. Food stalls include Menya Jiro ramen, D'Abruzzo NYC lamb skewers and Fondue Baguette.",
+      "event_location": "Columbus Circle, 59th St and Central Park West, New York, NY 10023",
+      "more_info": "official page: https://urbanspacemarkets.com/pages/columbus-circle"
+    },
+    {
+      "event_id": 119,
+      "event_date": "2026-12-24",
+      "event_name": "Columbus Circle Holiday Market",
+      "event_desc": "Free holiday market from Urbanspace at the southwest corner of Central Park, with 129 booths, 31 of them food and drink. Open daily Dec 1 to 31, 2026; it closed on Christmas Day in 2025. Food stalls include Menya Jiro ramen, D'Abruzzo NYC lamb skewers and Fondue Baguette.",
+      "event_location": "Columbus Circle, 59th St and Central Park West, New York, NY 10023",
+      "more_info": "official page: https://urbanspacemarkets.com/pages/columbus-circle"
+    },
+    {
+      "event_id": 119,
+      "event_date": "2026-12-27",
+      "event_name": "Columbus Circle Holiday Market",
+      "event_desc": "Free holiday market from Urbanspace at the southwest corner of Central Park, with 129 booths, 31 of them food and drink. Open daily Dec 1 to 31, 2026; it closed on Christmas Day in 2025. Food stalls include Menya Jiro ramen, D'Abruzzo NYC lamb skewers and Fondue Baguette.",
+      "event_location": "Columbus Circle, 59th St and Central Park West, New York, NY 10023",
+      "more_info": "official page: https://urbanspacemarkets.com/pages/columbus-circle"
+    },
+    {
+      "event_id": 119,
+      "event_date": "2026-12-28",
+      "event_name": "Columbus Circle Holiday Market",
+      "event_desc": "Free holiday market from Urbanspace at the southwest corner of Central Park, with 129 booths, 31 of them food and drink. Open daily Dec 1 to 31, 2026; it closed on Christmas Day in 2025. Food stalls include Menya Jiro ramen, D'Abruzzo NYC lamb skewers and Fondue Baguette.",
+      "event_location": "Columbus Circle, 59th St and Central Park West, New York, NY 10023",
+      "more_info": "official page: https://urbanspacemarkets.com/pages/columbus-circle"
+    },
+    {
+      "event_id": 119,
+      "event_date": "2026-12-29",
+      "event_name": "Columbus Circle Holiday Market",
+      "event_desc": "Free holiday market from Urbanspace at the southwest corner of Central Park, with 129 booths, 31 of them food and drink. Open daily Dec 1 to 31, 2026; it closed on Christmas Day in 2025. Food stalls include Menya Jiro ramen, D'Abruzzo NYC lamb skewers and Fondue Baguette.",
+      "event_location": "Columbus Circle, 59th St and Central Park West, New York, NY 10023",
+      "more_info": "official page: https://urbanspacemarkets.com/pages/columbus-circle"
+    },
+    {
+      "event_id": 119,
+      "event_date": "2026-12-30",
+      "event_name": "Columbus Circle Holiday Market",
+      "event_desc": "Free holiday market from Urbanspace at the southwest corner of Central Park, with 129 booths, 31 of them food and drink. Open daily Dec 1 to 31, 2026; it closed on Christmas Day in 2025. Food stalls include Menya Jiro ramen, D'Abruzzo NYC lamb skewers and Fondue Baguette.",
+      "event_location": "Columbus Circle, 59th St and Central Park West, New York, NY 10023",
+      "more_info": "official page: https://urbanspacemarkets.com/pages/columbus-circle"
+    },
+    {
+      "event_id": 119,
+      "event_date": "2026-12-31",
+      "event_name": "Columbus Circle Holiday Market",
+      "event_desc": "Free holiday market from Urbanspace at the southwest corner of Central Park, with 129 booths, 31 of them food and drink. Open daily Dec 1 to 31, 2026; it closed on Christmas Day in 2025. Food stalls include Menya Jiro ramen, D'Abruzzo NYC lamb skewers and Fondue Baguette.",
+      "event_location": "Columbus Circle, 59th St and Central Park West, New York, NY 10023",
+      "more_info": "official page: https://urbanspacemarkets.com/pages/columbus-circle"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2026-11-29",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2026-11-30",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2026-12-01",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2026-12-02",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2026-12-03",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2026-12-04",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2026-12-06",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2026-12-07",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2026-12-08",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2026-12-09",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2026-12-10",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2026-12-11",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2026-12-13",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2026-12-14",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2026-12-15",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2026-12-16",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2026-12-17",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2026-12-18",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2026-12-20",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2026-12-21",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2026-12-22",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2026-12-23",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2026-12-24",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2026-12-25",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2026-12-27",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2026-12-28",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2026-12-29",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2026-12-30",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2026-12-31",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2027-01-01",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2027-01-03",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2027-01-04",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2027-01-05",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2027-01-06",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2027-01-07",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2027-01-08",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2027-01-10",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2027-01-11",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2027-01-12",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2027-01-13",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2027-01-14",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2027-01-15",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2027-01-17",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2027-01-18",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2027-01-19",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2027-01-20",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2027-01-21",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2027-01-22",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2027-01-24",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2027-01-25",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2027-01-26",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2027-01-27",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2027-01-28",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2027-01-29",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2027-01-31",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2027-02-01",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2027-02-02",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2027-02-03",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2027-02-04",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2027-02-05",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2027-02-07",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2027-02-08",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2027-02-09",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2027-02-10",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2027-02-11",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2027-02-12",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2027-02-14",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2027-02-15",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2027-02-16",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2027-02-17",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2027-02-18",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2027-02-19",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2027-02-21",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2027-02-22",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2027-02-23",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2027-02-24",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2027-02-25",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2027-02-26",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 120,
+      "event_date": "2027-02-28",
+      "event_name": "Bank of America Winter Village at Bryant Park",
+      "event_desc": "Free to visit, every day through Feb 28, 2027: The Lodge food hall by the rink is open 10 AM to 10 PM (until midnight through Jan 3), and the holiday shops, with dozens of food stalls, run through Jan 3. Food stalls include Bao By Kaya, Chama Mama and Red Hook Lobster Pound.",
+      "event_location": "Bryant Park, 6th Ave between 40th and 42nd St, New York, NY 10018",
+      "more_info": "official page: https://bryantpark.org/activities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
+      "event_id": 123,
+      "event_date": "2026-12-05",
+      "event_name": "Grand Army Plaza Menorah Lighting",
+      "event_desc": "Free hot latkes every night of Chanukah at the giant menorah lighting at Grand Army Plaza from Chabad of Park Slope, Dec 4 to 11, 2026. Lighting times change nightly; on Sunday, Dec 6 a live concert starts at 4 PM before the 5 PM lighting.",
+      "event_location": "Grand Army Plaza, Prospect Park, Brooklyn, NY 11238",
+      "more_info": "official page: https://www.prospectpark.org/event/grand-army-plaza-menorah-lighting-3/2026-12-04/"
+    },
+    {
+      "event_id": 123,
+      "event_date": "2026-12-07",
+      "event_name": "Grand Army Plaza Menorah Lighting",
+      "event_desc": "Free hot latkes every night of Chanukah at the giant menorah lighting at Grand Army Plaza from Chabad of Park Slope, Dec 4 to 11, 2026. Lighting times change nightly; on Sunday, Dec 6 a live concert starts at 4 PM before the 5 PM lighting.",
+      "event_location": "Grand Army Plaza, Prospect Park, Brooklyn, NY 11238",
+      "more_info": "official page: https://www.prospectpark.org/event/grand-army-plaza-menorah-lighting-3/2026-12-04/"
+    },
+    {
+      "event_id": 123,
+      "event_date": "2026-12-08",
+      "event_name": "Grand Army Plaza Menorah Lighting",
+      "event_desc": "Free hot latkes every night of Chanukah at the giant menorah lighting at Grand Army Plaza from Chabad of Park Slope, Dec 4 to 11, 2026. Lighting times change nightly; on Sunday, Dec 6 a live concert starts at 4 PM before the 5 PM lighting.",
+      "event_location": "Grand Army Plaza, Prospect Park, Brooklyn, NY 11238",
+      "more_info": "official page: https://www.prospectpark.org/event/grand-army-plaza-menorah-lighting-3/2026-12-04/"
+    },
+    {
+      "event_id": 123,
+      "event_date": "2026-12-09",
+      "event_name": "Grand Army Plaza Menorah Lighting",
+      "event_desc": "Free hot latkes every night of Chanukah at the giant menorah lighting at Grand Army Plaza from Chabad of Park Slope, Dec 4 to 11, 2026. Lighting times change nightly; on Sunday, Dec 6 a live concert starts at 4 PM before the 5 PM lighting.",
+      "event_location": "Grand Army Plaza, Prospect Park, Brooklyn, NY 11238",
+      "more_info": "official page: https://www.prospectpark.org/event/grand-army-plaza-menorah-lighting-3/2026-12-04/"
+    },
+    {
+      "event_id": 123,
+      "event_date": "2026-12-10",
+      "event_name": "Grand Army Plaza Menorah Lighting",
+      "event_desc": "Free hot latkes every night of Chanukah at the giant menorah lighting at Grand Army Plaza from Chabad of Park Slope, Dec 4 to 11, 2026. Lighting times change nightly; on Sunday, Dec 6 a live concert starts at 4 PM before the 5 PM lighting.",
+      "event_location": "Grand Army Plaza, Prospect Park, Brooklyn, NY 11238",
+      "more_info": "official page: https://www.prospectpark.org/event/grand-army-plaza-menorah-lighting-3/2026-12-04/"
+    },
+    {
+      "event_id": 123,
+      "event_date": "2026-12-11",
+      "event_name": "Grand Army Plaza Menorah Lighting",
+      "event_desc": "Free hot latkes every night of Chanukah at the giant menorah lighting at Grand Army Plaza from Chabad of Park Slope, Dec 4 to 11, 2026. Lighting times change nightly; on Sunday, Dec 6 a live concert starts at 4 PM before the 5 PM lighting.",
+      "event_location": "Grand Army Plaza, Prospect Park, Brooklyn, NY 11238",
+      "more_info": "official page: https://www.prospectpark.org/event/grand-army-plaza-menorah-lighting-3/2026-12-04/"
     }
   ]
 }
