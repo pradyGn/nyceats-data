@@ -1,5 +1,8 @@
-# Validate every push by parsing docs/v1/events.json. Catches a typo'd
-# direct web-UI edit before the broken payload reaches iOS clients.
+# Validate every push by parsing both events feeds: docs/v2/events.json (the
+# full feed, read by NYCEats 1.2.1 and later) and docs/v1/events.json (the
+# legacy view for 1.2.0 and older, whose multi-day events read a past date).
+# Catches a typo'd direct web-UI edit before the broken payload reaches iOS
+# clients.
 name: validate
 
 on:
@@ -17,29 +20,45 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Validate events.json is well-formed
-        run: python -m json.tool docs/v1/events.json > /dev/null
-      - name: Validate schema_version and key presence
+      - name: Validate both feeds are well-formed
+        run: |
+          python -m json.tool docs/v1/events.json > /dev/null
+          python -m json.tool docs/v2/events.json > /dev/null
+      - name: Validate schema_version, key presence and matching slots
         run: |
           python <<'PY'
           import json, sys
-          with open("docs/v1/events.json") as f:
-              env = json.load(f)
-          missing = [k for k in ("schema_version", "generated_at", "events") if k not in env]
-          if missing:
-              print(f"FAIL: missing top-level key(s): {missing}", file=sys.stderr)
-              sys.exit(1)
-          if env["schema_version"] != 1:
-              print(f"FAIL: schema_version != 1 (got {env['schema_version']})", file=sys.stderr)
-              sys.exit(1)
-          for i, ev in enumerate(env["events"]):
-              for k in ("event_id", "event_date", "event_name", "event_desc",
-                        "event_location", "more_info"):
-                  if k not in ev:
-                      print(f"FAIL: events[{i}] missing key {k!r}", file=sys.stderr)
-                      sys.exit(1)
-              if not isinstance(ev["event_id"], int):
-                  print(f"FAIL: events[{i}].event_id is not int: {ev['event_id']!r}", file=sys.stderr)
+          feeds = {}
+          for path in ("docs/v1/events.json", "docs/v2/events.json"):
+              with open(path) as f:
+                  env = json.load(f)
+              missing = [k for k in ("schema_version", "generated_at", "events") if k not in env]
+              if missing:
+                  print(f"FAIL: {path}: missing top-level key(s): {missing}", file=sys.stderr)
                   sys.exit(1)
-          print(f"OK — {len(env['events'])} events validated.")
+              if env["schema_version"] != 1:
+                  print(f"FAIL: {path}: schema_version != 1 (got {env['schema_version']})", file=sys.stderr)
+                  sys.exit(1)
+              for i, ev in enumerate(env["events"]):
+                  for k in ("event_id", "event_date", "event_name", "event_desc",
+                            "event_location", "more_info"):
+                      if k not in ev:
+                          print(f"FAIL: {path}: events[{i}] missing key {k!r}", file=sys.stderr)
+                          sys.exit(1)
+                  if not isinstance(ev["event_id"], int):
+                      print(f"FAIL: {path}: events[{i}].event_id is not int: {ev['event_id']!r}", file=sys.stderr)
+                      sys.exit(1)
+              feeds[path] = env["events"]
+              print(f"OK: {path}: {len(env['events'])} events validated.")
+          # Row ids are positional, so the two views must hold the same events
+          # in the same slots; only event_date may differ (v1 hides rows).
+          v1, v2 = feeds["docs/v1/events.json"], feeds["docs/v2/events.json"]
+          if len(v1) != len(v2):
+              print(f"FAIL: v1 has {len(v1)} events, v2 has {len(v2)}", file=sys.stderr)
+              sys.exit(1)
+          for i, (a, b) in enumerate(zip(v1, v2)):
+              if {k: v for k, v in a.items() if k != "event_date"} != {k: v for k, v in b.items() if k != "event_date"}:
+                  print(f"FAIL: slot {i + 1} holds different events in v1 and v2", file=sys.stderr)
+                  sys.exit(1)
+          print("OK: v1 and v2 hold the same events in the same slots.")
           PY

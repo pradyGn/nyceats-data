@@ -6,13 +6,24 @@ release.
 
 ## What's published
 
-| Path | URL | Schema |
-| --- | --- | --- |
-| `docs/v1/events.json` | https://pradygn.github.io/nyceats-data/v1/events.json | v1 events envelope |
+| Path | URL | Read by | Schema |
+| --- | --- | --- | --- |
+| `docs/v2/events.json` | https://pradygn.github.io/nyceats-data/v2/events.json | NYCEats 1.2.1 and later | v1 events envelope, full feed |
+| `docs/v1/events.json` | https://pradygn.github.io/nyceats-data/v1/events.json | NYCEats 1.2.0 and older | v1 events envelope, legacy view |
 
-The `docs/` folder is published by GitHub Pages. The `/v1/` path segment is
-the wire-format major version — a future breaking schema change would publish
-to `docs/v2/` while keeping `/v1/` available for already-installed app builds.
+The `docs/` folder is published by GitHub Pages. The path segment names which
+app builds read the file:
+
+- `/v2/` is the full feed. NYCEats 1.2.1 folds each multi-day event into one
+  card per month.
+- `/v1/` is the same feed, slot for slot, for builds that draw one card per
+  row.
+
+Since 2026-11-28 (EP00.T78 in the main repo) every upcoming row of an event
+with two or more days in one month reads `2026-11-27` in `/v1/`, so those builds
+hide it instead of drawing a card per day. NYC Restaurant Week is left alone,
+since 1.2.0 already folds it. Rows keep their slots in both files, because the
+app keys saved events by position.
 
 ## Schema (v1)
 
@@ -46,9 +57,11 @@ and writes JSON to:
 
 1. `NYCEats/NYCEats/Resources/events_fallback.json` — the bundled offline copy
    shipped with the next iOS build.
-2. `../nyceats-data/docs/v1/events.json` — this file. After running the
-   publisher, commit + push this repo and GitHub Pages serves the update
-   within ~60 seconds.
+2. `../nyceats-data/docs/v2/events.json` — the full feed.
+3. `../nyceats-data/docs/v1/events.json` — the legacy view of the same rows.
+
+After running the publisher, commit and push this repo, and GitHub Pages
+serves the update within about 60 seconds.
 
 Typical workflow:
 
@@ -57,13 +70,14 @@ Typical workflow:
 uv run tools/publish_events.py
 
 # Then in this repo:
-git -C ../nyceats-data add docs/v1/events.json
+git -C ../nyceats-data add docs/v1/events.json docs/v2/events.json
 git -C ../nyceats-data commit -m "events: <one-line change>"
 git -C ../nyceats-data push origin main
 ```
 
 ## Validation
 
-Every push to `main` runs the workflow at `.github/workflows/validate.yml`,
-which loads `docs/v1/events.json` with `python -m json.tool`. A typo'd direct
-web-UI edit therefore fails CI rather than serving a broken payload to clients.
+Every push to `main` runs the workflow at `.github/workflows/validate.yml`.
+It parses both feeds, checks their keys and types, and checks that v1 and v2
+hold the same events in the same slots. A typo'd direct web-UI edit therefore
+fails CI rather than serving a broken payload to clients.
