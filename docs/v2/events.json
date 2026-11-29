@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T02:10:37Z",
+  "generated_at": "2026-11-29T03:23:13Z",
   "ttl_seconds": 600,
   "events": [
     {
@@ -3770,6 +3770,638 @@
       "event_desc": "Free hot latkes every night of Chanukah at the giant menorah lighting at Grand Army Plaza from Chabad of Park Slope, Dec 4 to 11, 2026. Lighting times change nightly; on Sunday, Dec 6 a live concert starts at 4 PM before the 5 PM lighting.",
       "event_location": "Grand Army Plaza, Prospect Park, Brooklyn, NY 11238",
       "more_info": "official page: https://www.prospectpark.org/event/grand-army-plaza-menorah-lighting-3/2026-12-04/"
+    },
+    {
+      "event_id": 133,
+      "event_date": "2027-05-08",
+      "event_name": "Japan Parade & Street Fair",
+      "event_desc": "Free Japanese parade on Central Park West and a street fair with 30+ Japanese food vendors on the Upper West Side, from Japan Day Inc. Saturday, May 8, 2027; times and blocks are to be announced. In 2026 the fair filled W 72nd St. Past vendors include BentOn, Oconomi and Menya Jiro.",
+      "event_location": "Central Park West and W 72nd St, Upper West Side, New York, NY 10023",
+      "more_info": "official page: https://www.japanparadenyc.org/"
+    },
+    {
+      "event_id": 134,
+      "event_date": "May 2027 (dates TBA)",
+      "event_name": "DanceAfrica Bazaar",
+      "event_desc": "Free outdoor bazaar outside BAM with 150+ vendors selling African, Caribbean and African American food, crafts and fashion, part of DanceAfrica's 50th festival, May 28 to 31, 2027. Bazaar days are not yet announced; in 2026 it ran Saturday to Monday of Memorial Day weekend.",
+      "event_location": "Ashland Pl between Hanson Pl and Fulton St, Fort Greene, Brooklyn, NY 11217",
+      "more_info": "official page: https://www.bam.org/da50"
+    },
+    {
+      "event_id": 135,
+      "event_date": "2027-06-04",
+      "event_name": "Brooklyn Eats Here",
+      "event_desc": "Free night market of about 50 Brooklyn food vendors at Industry City, from the team behind the Bronx Night Market and Harlem Summer Nights. Fridays, June 4 and October 1, 2027, 5:00 PM - 10:00 PM; RSVP required, dates subject to final permits. Past vendors include Jasmine's Roti and Paella Party.",
+      "event_location": "Industry City, Sunset Park, Brooklyn, NY 11232",
+      "more_info": "official page: https://brooklyneatshere.com/"
+    },
+    {
+      "event_id": 135,
+      "event_date": "2027-10-01",
+      "event_name": "Brooklyn Eats Here",
+      "event_desc": "Free night market of about 50 Brooklyn food vendors at Industry City, from the team behind the Bronx Night Market and Harlem Summer Nights. Fridays, June 4 and October 1, 2027, 5:00 PM - 10:00 PM; RSVP required, dates subject to final permits. Past vendors include Jasmine's Roti and Paella Party.",
+      "event_location": "Industry City, Sunset Park, Brooklyn, NY 11232",
+      "more_info": "official page: https://brooklyneatshere.com/"
+    },
+    {
+      "event_id": 136,
+      "event_date": "2027-06-20",
+      "event_name": "Egg Rolls, Egg Creams & Empanadas Festival",
+      "event_desc": "Free street festival outside the Museum at Eldridge Street celebrating the Lower East Side's mix of cultures, with egg rolls, egg creams and empanadas for sale. Sunday, June 20, 2027, 12:00 PM - 4:00 PM. Past vendors include Wo Hop, Brooklyn Seltzer Boys and Mia's Cocina.",
+      "event_location": "Eldridge St between Canal St and Division St, Lower East Side, New York, NY 10002",
+      "more_info": "official page: https://www.eldridgestreet.org/eee-festival"
+    },
+    {
+      "event_id": 137,
+      "event_date": "February 2027 (estimated month, dates TBA)",
+      "event_name": "Pearl River Mart Lunar New Year Extravaganza",
+      "event_desc": "Free Lunar New Year celebration from Pearl River Mart at Chelsea Market, with Asian food for sale from Pearl River Mart Foods vendors on the lower level. 2027 date not yet announced; the ninth edition ran on Sunday, March 1, 2026. Past vendors include Mao's Bao, Kimbap Lab and Maxi's Noodle.",
+      "event_location": "Chelsea Market, 75 9th Ave, Chelsea, New York, NY 10011",
+      "more_info": "official page: https://pearlriver.com/pages/upcoming-events; trusted source: https://www.chelseamarket.com/events-all/lunar-new-year-2026"
+    },
+    {
+      "event_id": 138,
+      "event_date": "December 2026 (estimated month, dates TBA)",
+      "event_name": "Indonesian Food Bazaar",
+      "event_desc": "Free monthly bazaar of Indonesian home cooks, running since 2012 and held in the parish house of St. James Episcopal Church in Elmhurst since 2014, usually on a Saturday. Dates post on the organizer's Facebook page. Past vendors include Taste of Surabaya and Dapur Tios.",
+      "event_location": "St. James Parish House, 84-07 Broadway, Elmhurst, Queens, NY 11373",
+      "more_info": "official social/event page: https://www.facebook.com/IndonesiaFoodBazaar"
+    },
+    {
+      "event_id": 139,
+      "event_date": "April 2027 (estimated month, dates TBA)",
+      "event_name": "Sikh Day Parade",
+      "event_desc": "Free Sikh parade on Madison Ave that ends at Madison Square Park, where gurdwaras serve langar, free vegetarian meals, to the crowd; one Richmond Hill gurdwara cooked 50,000 meals for the 2023 parade. 2027 date not yet announced; it ran on Saturday, April 25, 2026.",
+      "event_location": "Madison Ave between E 24th St and E 26th St, NoMad, New York, NY 10010",
+      "more_info": "trusted source: https://www.cbsnews.com/newyork/news/new-york-city-annual-sikh-day-parade-2023/; trusted source: https://flatironnomad.nyc/event/district-event-sikh-day-parade-4/"
+    },
+    {
+      "event_id": 140,
+      "event_date": "May 2027 (estimated month, dates TBA)",
+      "event_name": "Kimisis Theotokou Greek Festival",
+      "event_desc": "Free Greek festival at Kimisis Theotokou Greek Orthodox Church in Park Slope, with Greek food and pastries from the parish, live music and dancing. 2027 dates not yet announced; the 2026 festival ran Friday to Sunday, May 1 to 3.",
+      "event_location": "Kimisis Theotokou Greek Orthodox Church, 224 18th St, Park Slope, Brooklyn, NY 11215",
+      "more_info": "official social/event page: https://www.instagram.com/parkslopegreekfest/"
+    },
+    {
+      "event_id": 141,
+      "event_date": "May 2027 (estimated month, dates TBA)",
+      "event_name": "Korea Fest",
+      "event_desc": "Korean food festival on 6th Ave in Koreatown; both 2026 editions, May 9 and September 13, ran as KOPINO Fest with Philippines Fest, with Korean and Filipino street food, and September's was free to enter. 2027 dates not yet announced. Past vendors include Twisted Potato and Kimchi Korner NYC.",
+      "event_location": "6th Ave at W 32nd St, Koreatown, New York, NY 10001",
+      "more_info": "official page: https://www.koreafest.com"
+    },
+    {
+      "event_id": 141,
+      "event_date": "September 2027 (estimated month, dates TBA)",
+      "event_name": "Korea Fest",
+      "event_desc": "Korean food festival on 6th Ave in Koreatown; both 2026 editions, May 9 and September 13, ran as KOPINO Fest with Philippines Fest, with Korean and Filipino street food, and September's was free to enter. 2027 dates not yet announced. Past vendors include Twisted Potato and Kimchi Korner NYC.",
+      "event_location": "6th Ave at W 32nd St, Koreatown, New York, NY 10001",
+      "more_info": "official page: https://www.koreafest.com"
+    },
+    {
+      "event_id": 142,
+      "event_date": "May 2027 (estimated month, dates TBA)",
+      "event_name": "St. George Ukrainian Festival",
+      "event_desc": "Free Ukrainian street festival on E 7th St outside St. George Ukrainian Catholic Church, with pierogi, borscht and stuffed cabbage from the parish, music and dancing. 2027 dates not yet announced; the 50th festival ran Friday to Sunday, May 15 to 17, 2026.",
+      "event_location": "St. George Ukrainian Catholic Church, 30 E 7th St, East Village, New York, NY 10003",
+      "more_info": "official social/event page: https://www.facebook.com/StGeorgesUkrainianFestivalNYC; trusted source: https://evgrieve.com/2026/05/the-50th-anniversary-edition-of.html"
+    },
+    {
+      "event_id": 143,
+      "event_date": "May 2027 (estimated month, dates TBA)",
+      "event_name": "St. Demetrios Greek Festival",
+      "event_desc": "Free Greek festival on the grounds of St. Demetrios Cathedral in Astoria, with Greek cooking and pastries from the community, rides and dancing. 2027 dates not yet announced; the 52nd festival ran Thursday to Sunday, May 14 to 17, 2026.",
+      "event_location": "St. Demetrios Cathedral, 30-11 30th Dr, Astoria, Queens, NY 11102",
+      "more_info": "official page: https://saintdemetriosastoria.com/"
+    },
+    {
+      "event_id": 144,
+      "event_date": "May 2027 (estimated month, dates TBA)",
+      "event_name": "Greek Jewish Festival",
+      "event_desc": "Free festival on Broome St outside Kehila Kedosha Janina, the Romaniote synagogue, with kosher Greek food and homemade pastries, Greek and Sephardic music and dancing. 2027 date not yet announced; the 11th festival ran on Sunday, May 17, 2026.",
+      "event_location": "Kehila Kedosha Janina Synagogue and Museum, 280 Broome St, Lower East Side, New York, NY 10002",
+      "more_info": "official page: https://www.greekjewishfestival.com/"
+    },
+    {
+      "event_id": 145,
+      "event_date": "May 2027 (estimated month, dates TBA)",
+      "event_name": "Passport to Taiwan",
+      "event_desc": "Free Taiwanese festival at Union Square North with night-market food such as oyster omelettes, braised pork rice, gua bao and bubble tea, plus performances. 2027 date not yet announced; it ran on Sunday, May 24, 2026. Past vendors include A-Pou's Taste and C Bao Asian Buns.",
+      "event_location": "Union Square North, E 17th St between Park Ave S and Broadway, New York, NY 10003",
+      "more_info": "official page: https://p2tw.org/"
+    },
+    {
+      "event_id": 146,
+      "event_date": "May 2027 (estimated month, dates TBA)",
+      "event_name": "NYC Eid Festival",
+      "event_desc": "Free Eid street festival from Malikah on Steinway St in Astoria's Little Egypt, with halal street food, Muslim-owned businesses, music and dance. 2027 date not yet announced; it ran on Saturday, May 30, 2026. Vendors at Malikah's 2025 Ramadan Night Market on the same blocks included Mokafe, Levant and Zaytoun.",
+      "event_location": "Steinway St between 25th Ave and 28th Ave, Astoria, Queens, NY 11103",
+      "more_info": "official page: https://www.malikah.org/events"
+    },
+    {
+      "event_id": 147,
+      "event_date": "June 2027 (estimated month, dates TBA)",
+      "event_name": "Philippine Independence Day Street Fair",
+      "event_desc": "Free Filipino street fair on E 26th St off Madison Ave after the Philippine Independence Day Parade, with 25 to 30 Filipino food vendors (lechon, sisig, halo-halo, ube). 2027 date not yet announced; it ran on Sunday, June 7, 2026. Past vendors include So Sarap NYC and Lechon Bae.",
+      "event_location": "E 26th St between Madison Ave and Park Ave S, NoMad, New York, NY 10010",
+      "more_info": "official page: https://pidci.org/"
+    },
+    {
+      "event_id": 148,
+      "event_date": "June 2027 (estimated month, dates TBA)",
+      "event_name": "Brooklyn Greek Festival",
+      "event_desc": "Free week-long Greek festival on Schermerhorn St outside Saints Constantine & Helen Cathedral, with souvlaki, gyros, moussaka, baklava and loukoumades from the parish, held since 1977. 2027 dates not yet announced; the 2026 festival ran Monday to Sunday, June 1 to 7.",
+      "event_location": "Saints Constantine & Helen Cathedral, 64 Schermerhorn St, Downtown Brooklyn, NY 11201",
+      "more_info": "official page: https://stconstantinecathedral.org/the-brooklyn-greek-festival/"
+    },
+    {
+      "event_id": 149,
+      "event_date": "June 2027 (estimated month, dates TBA)",
+      "event_name": "Brooklyn Bangladesh Street Fair",
+      "event_desc": "Free Bangladeshi street fair in Kensington's Little Bangladesh at Church and McDonald Aves, with Bangladeshi food, clothing, music and children's activities. 2027 date not yet announced; it ran on Saturday, June 6, 2026.",
+      "event_location": "McDonald Ave between Church Ave and Ave C, Kensington, Brooklyn, NY 11218",
+      "more_info": "official social/event page: https://www.facebook.com/Bangladesh-America-Friendship-Society-502106146552648/; trusted source: https://www.bangladeshcircle.com/event/brooklyn-bangladesh-street-fair-2026/"
+    },
+    {
+      "event_id": 150,
+      "event_date": "2027-06-27",
+      "event_name": "Bronx Bangla Mela",
+      "event_desc": "Free Bangladeshi street festival from the Bangladeshi American Cultural Association, with pitha, fuchka and other Bangladeshi food, crafts and music. Sunday, June 27, 2027; venue and hours are to be announced. In 2026 it filled Purdy St in Parkchester.",
+      "event_location": "Venue TBA, Bronx, NY",
+      "more_info": "official page: https://bacaus.com/%e0%a6%a6%e0%a7%81%e0%a6%87-%e0%a6%aa%e0%a7%8d%e0%a6%b0%e0%a6%ac%e0%a6%be%e0%a6%b8%e0%a7%80%e0%a6%b0-%e0%a6%ae%e0%a6%be%e0%a6%97%e0%a6%ab%e0%a7%87%e0%a6%b0%e0%a6%be%e0%a6%a4-%e0%a6%95%e0%a6%be/"
+    },
+    {
+      "event_id": 151,
+      "event_date": "June 2027 (estimated month, dates TBA)",
+      "event_name": "Dine Around Downtown",
+      "event_desc": "Free-entry lunchtime food festival at Fosun Plaza, where about 50 Lower Manhattan restaurants sell signature dishes for $5 to $10, running since 1997. 2027 date not yet announced; it ran on Thursday, June 4, 2026. Past vendors include Benares and Brooklyn Chop House.",
+      "event_location": "Fosun Plaza, 28 Liberty St, Financial District, New York, NY 10005",
+      "more_info": "official page: https://downtownny.com/community-food-festival/"
+    },
+    {
+      "event_id": 152,
+      "event_date": "June 2027 (estimated month, dates TBA)",
+      "event_name": "Feast of Saint Anthony on Arthur Avenue",
+      "event_desc": "Free five-day feast in the Bronx's Little Italy at E 187th St and Arthur Ave, with food stands, live music and rides, hosted by Our Lady of Mount Carmel Church. 2027 dates not yet announced; it ran Wednesday to Sunday, June 10 to 14, 2026.",
+      "event_location": "E 187th St and Arthur Ave, Belmont, Bronx, NY 10458",
+      "more_info": "trusted source: https://bronxlittleitaly.com/events/the-feast-of-saint-anthony-2026/"
+    },
+    {
+      "event_id": 153,
+      "event_date": "June 2027 (estimated month, dates TBA)",
+      "event_name": "Juneteenth Food Festival at Weeksville",
+      "event_desc": "Free Juneteenth festival at Weeksville Heritage Center with 31 Black-owned pop-ups, restaurants and food trucks, curated by Black-Owned Brooklyn. 2027 date not yet announced; the fifth festival ran on June 19, 2026. Past vendors include Miss Holly's Smokehouse and GG's Fish & Chips.",
+      "event_location": "Weeksville Heritage Center, 158 Buffalo Ave, Crown Heights, Brooklyn, NY 11213",
+      "more_info": "official page: https://www.weeksvillesociety.org/event/5th-annual-juneteenth-food-festival/"
+    },
+    {
+      "event_id": 154,
+      "event_date": "June 2027 (estimated month, dates TBA)",
+      "event_name": "Taste the Caribbean Food Festival",
+      "event_desc": "Free Caribbean food festival at Restoration Plaza in Bed-Stuy with nearly 40 vendors selling jerk chicken, shrimp empanadas and roti, plus steel drums. 2027 dates not yet announced; the first festival ran June 27 and 28, 2026. Past vendors include Cocoa Bean Juice and Salad Bar.",
+      "event_location": "Restoration Plaza, 1368 Fulton St, Bedford-Stuyvesant, Brooklyn, NY 11216",
+      "more_info": "official page: https://www.getviraleats.com/pages/taste-the-caribbean-food-festival"
+    },
+    {
+      "event_id": 155,
+      "event_date": "June 2027 (estimated month, dates TBA)",
+      "event_name": "Chinatown Nights",
+      "event_desc": "Free night market at Forsyth Plaza from Think!Chinatown, where most dishes cost $7 or less, with DJs and performances. 2027 dates not yet announced; it ran on two Friday nights in 2026, June 26 and July 10. Past vendors include Jinmen Shaokao and Phuntsok's Momo.",
+      "event_location": "Forsyth Plaza, Forsyth St between Canal St and Division St, Chinatown, New York, NY 10002",
+      "more_info": "official page: https://www.thinkchinatown.org/nightmarket/"
+    },
+    {
+      "event_id": 156,
+      "event_date": "July 2027 (estimated month, dates TBA)",
+      "event_name": "Williamsburg Giglio Feast",
+      "event_desc": "Free 12-day Italian feast around Our Lady of Mount Carmel in Williamsburg, held since 1887, with sausage and peppers, zeppole, cannoli and Italian ice from dozens of stands, rides and the Giglio lift. 2027 dates not yet announced; it ran July 8 to 19, 2026.",
+      "event_location": "Shrine Church of Our Lady of Mount Carmel, 275 N 8th St, Williamsburg, Brooklyn, NY 11211",
+      "more_info": "official page: https://www.olmcfeast.com/"
+    },
+    {
+      "event_id": 157,
+      "event_date": "July 2027 (estimated month, dates TBA)",
+      "event_name": "St. Irene Greek Festival",
+      "event_desc": "Free Greek festival at the Monastery of St. Irene Chrysovalantou in Astoria, with Greek food and pastries from the monastery, rides for children and Greek dancing. 2027 dates not yet announced; it ran Thursday to Sunday, July 23 to 26, 2026.",
+      "event_location": "Monastery of St. Irene Chrysovalantou, 36-07 23rd Ave, Astoria, Queens, NY 11105",
+      "more_info": "official page: https://new.stirene.org/index.php/festival/"
+    },
+    {
+      "event_id": 158,
+      "event_date": "August 2027 (estimated month, dates TBA)",
+      "event_name": "Festival Ecuatoriano",
+      "event_desc": "Free Ecuadorian festival outside the New York Hall of Science in Flushing Meadows Corona Park, with hornado, encebollado and llapingachos, music and dancing. 2027 date not yet announced; the 12th festival ran on Sunday, August 9, 2026.",
+      "event_location": "New York Hall of Science, 47-01 111th St, Flushing Meadows Corona Park, Queens, NY 11368",
+      "more_info": "official page: https://www.eccofny.com/eventos"
+    },
+    {
+      "event_id": 159,
+      "event_date": "August 2027 (estimated month, dates TBA)",
+      "event_name": "East Harlem Giglio Feast",
+      "event_desc": "Free four-day Italian feast on Pleasant Ave in Italian East Harlem, with zeppole, sausage and Italian food from vendors, a free concert and the dancing of the Giglio. 2027 dates not yet announced; it ran Thursday to Sunday, August 6 to 9, 2026.",
+      "event_location": "Pleasant Ave between E 114th St and E 116th St, East Harlem, New York, NY 10029",
+      "more_info": "official page: https://www.eastharlemgiglio.org/"
+    },
+    {
+      "event_id": 160,
+      "event_date": "August 2027 (estimated month, dates TBA)",
+      "event_name": "India Day Parade Food Fest",
+      "event_desc": "Free food fest with 45+ booths and food courts on E 26th St beside the India Day Parade on Madison Ave, from the Federation of Indian Associations. 2027 date not yet announced; it ran on Sunday, August 16, 2026.",
+      "event_location": "E 26th St between Madison Ave and Park Ave S, NoMad, New York, NY 10010",
+      "more_info": "official page: https://www.fianynjct.org/india-day-parade/"
+    },
+    {
+      "event_id": 161,
+      "event_date": "August 2027 (estimated month, dates TBA)",
+      "event_name": "Brooklyn Mela",
+      "event_desc": "Free Pakistan Independence Day mela on Coney Island Ave in Brooklyn's Little Pakistan, with stalls of Pakistani food, music and celebrations along the avenue. 2027 date not yet announced; it ran on Sunday, August 16, 2026.",
+      "event_location": "Coney Island Ave, Little Pakistan, Midwood, Brooklyn, NY 11230",
+      "more_info": "trusted source: https://www.bkreader.com/lifestyle-culture/pakistani-independence-day-in-brooklyn-12673840"
+    },
+    {
+      "event_id": 162,
+      "event_date": "August 2027 (estimated month, dates TBA)",
+      "event_name": "Queens International Food and Music Festival",
+      "event_desc": "Free festival at Phil Scooter Rizzuto Park in Richmond Hill with Guyanese and Caribbean food, live music and a curry cook-off between local restaurants. 2027 date not yet announced; its ninth year ran on Sunday, August 16, 2026. Past vendors include Dave's Guyana Fish and Grocery.",
+      "event_location": "Phil Scooter Rizzuto Park, Atlantic Ave and 125th St, Richmond Hill, Queens, NY 11419",
+      "more_info": "trusted source: https://qns.com/2026/08/queens-international-food-music-festival/"
+    },
+    {
+      "event_id": 163,
+      "event_date": "August 2027 (estimated month, dates TBA)",
+      "event_name": "Feast of Santa Rosalia",
+      "event_desc": "Free 11-day Italian feast on 18th Ave in Bensonhurst, with zeppole, cannoli, sausage and peppers and wood-fired slices, rides and a cannoli-eating contest. 2027 dates not yet announced; the 52nd feast ran August 20 to 30, 2026. Past vendors include Lucy's and Stella's zeppole stands.",
+      "event_location": "18th Ave between 68th St and Bay Ridge Pkwy, Bensonhurst, Brooklyn, NY 11204",
+      "more_info": "trusted source: https://secretnyc.co/feast-of-santa-rosalia-2026-brooklyn/"
+    },
+    {
+      "event_id": 164,
+      "event_date": "August 2027 (estimated month, dates TBA)",
+      "event_name": "Japan Village Summer Festival",
+      "event_desc": "Free Japanese summer festival at Japan Village in Industry City, with Japanese food and drinks, wanko soba and watermelon contests, games and performances for nearly 8,000 visitors. 2027 date not yet announced; it ran on Saturday, August 29, 2026.",
+      "event_location": "Japan Village, Industry City, 934 3rd Ave, Sunset Park, Brooklyn, NY 11232",
+      "more_info": "official page: https://www.japanvillage.com/summer-festival-2026"
+    },
+    {
+      "event_id": 165,
+      "event_date": "September 2027 (estimated month, dates TBA)",
+      "event_name": "West Indian American Day Carnival",
+      "event_desc": "Free Labor Day carnival parade on Eastern Parkway with over a million people and Caribbean food stalls along the route: jerk chicken, curry goat, roti and doubles. 2027 date not yet announced; it ran on Labor Day, September 7, 2026. Past vendors include Lin's Jamaican Jerk and Ella Spice.",
+      "event_location": "Eastern Parkway, Crown Heights, Brooklyn, NY 11213",
+      "more_info": "official page: https://wiadcacarnival.org/"
+    },
+    {
+      "event_id": 166,
+      "event_date": "September 2027 (estimated month, dates TBA)",
+      "event_name": "Taste of Times Square",
+      "event_desc": "Free-entry evening food festival on W 46th St's Restaurant Row and the Broadway plazas, with tastes from 30+ Times Square restaurants, most $5. 2027 date not yet announced; it ran on Wednesday, September 9, 2026. Past vendors include Junior's and Lagos.",
+      "event_location": "W 46th St between 7th Ave and 9th Ave, Times Square, New York, NY 10036",
+      "more_info": "official page: https://www.timessquarenyc.org/things-to-do/taste-of-times-square"
+    },
+    {
+      "event_id": 167,
+      "event_date": "September 2027 (estimated month, dates TBA)",
+      "event_name": "Mid-Autumn Good Market in Flushing",
+      "event_desc": "Free Mid-Autumn market in Flushing from World Journal with about 70 food, lifestyle and community booths: charcoal BBQ, Shanghai snacks, Taiwanese Hakka food and snail rice noodles. 2027 date not yet announced; it ran on Saturday, September 19, 2026.",
+      "event_location": "Kissena Blvd between Main St and Sanford Ave, Flushing, Queens, NY 11355",
+      "more_info": "official page: https://www.worldjournal.com/wj/story/121617/9762097"
+    },
+    {
+      "event_id": 168,
+      "event_date": "September 2027 (estimated month, dates TBA)",
+      "event_name": "Welcome to Chinatown Mid-Autumn Festival",
+      "event_desc": "Free Mid-Autumn Festival from Welcome to Chinatown at Gotham Park, with 100+ community-painted lanterns, art and 20+ local AAPI vendors of food, drink, art and retail. 2027 dates not yet announced; it ran October 2 to 4, 2026, with free RSVP. Past vendors include Anna Ye Tea and Chenzi.",
+      "event_location": "Gotham Park, 1 Rose St, Lower Manhattan, New York, NY 10038",
+      "more_info": "official page: https://welcometochinatown.com/mid-autumn-festival-2026"
+    },
+    {
+      "event_id": 169,
+      "event_date": "October 2027 (estimated month, dates TBA)",
+      "event_name": "New York African Restaurant Week Festival",
+      "event_desc": "Free festival at Restoration Plaza in Bed-Stuy with a market of 40+ food and fashion vendors, 17 of them food, sweets and drinks in 2026. 2027 dates not yet announced; it ran October 9, 10 and 18, 2026. Past vendors include Chef Ashia, Brooklyn Suya and Dabakh Kine.",
+      "event_location": "Restoration Plaza, 1368 Fulton St, Bedford-Stuyvesant, Brooklyn, NY 11216",
+      "more_info": "official page: https://africanrestaurantweek.com/newyork/"
+    },
+    {
+      "event_id": 170,
+      "event_date": "October 2027 (estimated month, dates TBA)",
+      "event_name": "NYC Halal Fest",
+      "event_desc": "Free halal food festival from MuslimFoodies with 30+ vendors, from desi dogs and Senegalese food to BBQ and Egyptian dishes. 2027 date and venue not yet announced; its third year ran on Saturday, November 7, 2026, at Astor Place. Past vendors include Holy Smokes and Watany.",
+      "event_location": "Venue TBA, New York, NY",
+      "more_info": "official page: https://muslimfoodiesnyc.com/events/nyc-halal-fest-2026"
+    },
+    {
+      "event_id": 171,
+      "event_date": "2026-12-05",
+      "event_name": "I AM CARIBBEING Holiday Market",
+      "event_desc": "Free holiday market at I AM CARIBBEING's headquarters in Little Caribbean, its 10th, with Caribbean eats and festive treats from black cake and sorrel to pepper sauces and spices, plus Caribbean makers. Saturdays and Sundays, Dec 5 to 20, 2026, 12:00 PM - 6:00 PM; free RSVP on Eventbrite. Past vendors include Spicegrove Roselle and Island Love Cakes.",
+      "event_location": "I AM CARIBBEING, 1399 Nostrand Ave, Flatbush, Brooklyn, NY 11226",
+      "more_info": "eventbrite: https://www.eventbrite.com/e/10th-annual-holiday-market-experience-with-i-am-caribbeing-tickets-2003826819960"
+    },
+    {
+      "event_id": 171,
+      "event_date": "2026-12-06",
+      "event_name": "I AM CARIBBEING Holiday Market",
+      "event_desc": "Free holiday market at I AM CARIBBEING's headquarters in Little Caribbean, its 10th, with Caribbean eats and festive treats from black cake and sorrel to pepper sauces and spices, plus Caribbean makers. Saturdays and Sundays, Dec 5 to 20, 2026, 12:00 PM - 6:00 PM; free RSVP on Eventbrite. Past vendors include Spicegrove Roselle and Island Love Cakes.",
+      "event_location": "I AM CARIBBEING, 1399 Nostrand Ave, Flatbush, Brooklyn, NY 11226",
+      "more_info": "eventbrite: https://www.eventbrite.com/e/10th-annual-holiday-market-experience-with-i-am-caribbeing-tickets-2003826819960"
+    },
+    {
+      "event_id": 171,
+      "event_date": "2026-12-12",
+      "event_name": "I AM CARIBBEING Holiday Market",
+      "event_desc": "Free holiday market at I AM CARIBBEING's headquarters in Little Caribbean, its 10th, with Caribbean eats and festive treats from black cake and sorrel to pepper sauces and spices, plus Caribbean makers. Saturdays and Sundays, Dec 5 to 20, 2026, 12:00 PM - 6:00 PM; free RSVP on Eventbrite. Past vendors include Spicegrove Roselle and Island Love Cakes.",
+      "event_location": "I AM CARIBBEING, 1399 Nostrand Ave, Flatbush, Brooklyn, NY 11226",
+      "more_info": "eventbrite: https://www.eventbrite.com/e/10th-annual-holiday-market-experience-with-i-am-caribbeing-tickets-2003826819960"
+    },
+    {
+      "event_id": 171,
+      "event_date": "2026-12-13",
+      "event_name": "I AM CARIBBEING Holiday Market",
+      "event_desc": "Free holiday market at I AM CARIBBEING's headquarters in Little Caribbean, its 10th, with Caribbean eats and festive treats from black cake and sorrel to pepper sauces and spices, plus Caribbean makers. Saturdays and Sundays, Dec 5 to 20, 2026, 12:00 PM - 6:00 PM; free RSVP on Eventbrite. Past vendors include Spicegrove Roselle and Island Love Cakes.",
+      "event_location": "I AM CARIBBEING, 1399 Nostrand Ave, Flatbush, Brooklyn, NY 11226",
+      "more_info": "eventbrite: https://www.eventbrite.com/e/10th-annual-holiday-market-experience-with-i-am-caribbeing-tickets-2003826819960"
+    },
+    {
+      "event_id": 171,
+      "event_date": "2026-12-19",
+      "event_name": "I AM CARIBBEING Holiday Market",
+      "event_desc": "Free holiday market at I AM CARIBBEING's headquarters in Little Caribbean, its 10th, with Caribbean eats and festive treats from black cake and sorrel to pepper sauces and spices, plus Caribbean makers. Saturdays and Sundays, Dec 5 to 20, 2026, 12:00 PM - 6:00 PM; free RSVP on Eventbrite. Past vendors include Spicegrove Roselle and Island Love Cakes.",
+      "event_location": "I AM CARIBBEING, 1399 Nostrand Ave, Flatbush, Brooklyn, NY 11226",
+      "more_info": "eventbrite: https://www.eventbrite.com/e/10th-annual-holiday-market-experience-with-i-am-caribbeing-tickets-2003826819960"
+    },
+    {
+      "event_id": 171,
+      "event_date": "2026-12-20",
+      "event_name": "I AM CARIBBEING Holiday Market",
+      "event_desc": "Free holiday market at I AM CARIBBEING's headquarters in Little Caribbean, its 10th, with Caribbean eats and festive treats from black cake and sorrel to pepper sauces and spices, plus Caribbean makers. Saturdays and Sundays, Dec 5 to 20, 2026, 12:00 PM - 6:00 PM; free RSVP on Eventbrite. Past vendors include Spicegrove Roselle and Island Love Cakes.",
+      "event_location": "I AM CARIBBEING, 1399 Nostrand Ave, Flatbush, Brooklyn, NY 11226",
+      "more_info": "eventbrite: https://www.eventbrite.com/e/10th-annual-holiday-market-experience-with-i-am-caribbeing-tickets-2003826819960"
+    },
+    {
+      "event_id": 172,
+      "event_date": "2027-11-27",
+      "event_name": "Chevere Holiday Market",
+      "event_desc": "Free family-friendly holiday market from Latin City at Greenwood Park, with Latin American food vendors, artisans and holiday drinks such as rompope, atole and champurrado. Saturday, November 27, 2027, 12:00 PM - 5:00 PM; free RSVP required.",
+      "event_location": "Greenwood Park, 555 7th Ave, South Slope, Brooklyn, NY 11215",
+      "more_info": "eventbrite: https://www.eventbrite.com/e/chevere-holiday-market-in-brooklyn-family-friendly-tickets-2004682573542"
+    },
+    {
+      "event_id": 173,
+      "event_date": "January 2027 (estimated month, dates TBA)",
+      "event_name": "Japanese New Year at Japan Village",
+      "event_desc": "Free Japanese New Year celebration at Japan Village in Industry City on New Year's Day, with traditional Japanese performances, cultural activities and free tastings. 2027 date not yet announced; it ran on January 1, 2026.",
+      "event_location": "Japan Village, Industry City, 934 3rd Ave, Sunset Park, Brooklyn, NY 11232",
+      "more_info": "eventbrite: https://www.eventbrite.com/o/japan-village-68360032873"
+    },
+    {
+      "event_id": 174,
+      "event_date": "January 2027 (estimated month, dates TBA)",
+      "event_name": "Kitsby Lunar New Year Market",
+      "event_desc": "Free indoor Lunar New Year market from Kitsby with 60+ AAPI vendors of food, art and goods, free with RSVP. 2027 dates not yet announced; it ran February 7 and 8, 2026, at Kitsby HQ in Long Island City. Past vendors include Rokstar Chicken and Spot Dessert Bar.",
+      "event_location": "Kitsby HQ, 44-02 11th St, Long Island City, Queens, NY 11101",
+      "more_info": "official social/event page: https://partiful.com/e/NXFAMt2St7CRriFChoXt"
+    },
+    {
+      "event_id": 175,
+      "event_date": "February 2027 (estimated month, dates TBA)",
+      "event_name": "MoMA PS1 Neighbor Night: Lunar New Year",
+      "event_desc": "Free all-ages Lunar New Year celebration at MoMA PS1 with free bites from Queens restaurants such as Lady M, Marathon Hong Kong Diner and Soothr. 2027 date not yet announced; it ran on Saturday, February 21, 2026, with free RSVP.",
+      "event_location": "MoMA PS1, 22-25 Jackson Ave, Long Island City, Queens, NY 11101",
+      "more_info": "official page: https://www.momaps1.org/en/events/707-neighbor-night"
+    },
+    {
+      "event_id": 176,
+      "event_date": "January 2027 (estimated month, dates TBA)",
+      "event_name": "Senator John Liu's Lunar New Year Celebration",
+      "event_desc": "Free Lunar New Year celebration from State Senator John Liu at Flushing High School, with live music, dancing, cultural performances, giveaways and free food from local restaurants. 2027 date not yet announced; it ran on Sunday, February 8, 2026.",
+      "event_location": "Flushing High School, 35-01 Union St, Flushing, Queens, NY 11354",
+      "more_info": "official page: https://www.nysenate.gov/newsroom/press-releases/2026/john-c-liu/hundreds-gather-senator-lius-lunar-new-year-celebration"
+    },
+    {
+      "event_id": 177,
+      "event_date": "February 2027 (estimated month, dates TBA)",
+      "event_name": "Lunar New Year at Queens Botanical Garden",
+      "event_desc": "Lunar New Year celebration at Queens Botanical Garden with performances and food vendors, free with a $5 suggested donation. 2027 date not yet announced; it ran on Saturday afternoon, February 21, 2026.",
+      "event_location": "Queens Botanical Garden, 43-50 Main St, Flushing, Queens, NY 11355",
+      "more_info": "official page: https://queensbotanical.org/event/lunar-new-year-at-the-garden/"
+    },
+    {
+      "event_id": 178,
+      "event_date": "2027-02-07",
+      "event_name": "Lunar New Year Celebration at Lincoln Center",
+      "event_desc": "Free family Lunar New Year celebration at David Geffen Hall with lion dancing, sugar painting and other crafts, storytime and food. Sunday, February 7, 2027, from 11:00 AM; free, first come, first served.",
+      "event_location": "David Geffen Hall, 10 Lincoln Center Plaza, Upper West Side, New York, NY 10023",
+      "more_info": "official page: https://www.lincolncenter.org/series/lincoln-center-presents/lunar-new-year-celebration-365"
+    },
+    {
+      "event_id": 179,
+      "event_date": "February 2027 (estimated month, dates TBA)",
+      "event_name": "Losar Fest",
+      "event_desc": "Free Tibetan New Year festival from the New York Tibetan Service Center, with traditional performances, gorshey dances, momos and vendors of Tibetan clothing and snacks. 2027 date not yet announced; it ran on Saturday, February 14, 2026, in Elmhurst.",
+      "event_location": "St. James Episcopal Church Parish House, 84-13 Broadway, Elmhurst, Queens, NY 11373",
+      "more_info": "official page: https://www.nytsc.org/events-2"
+    },
+    {
+      "event_id": 180,
+      "event_date": "2027-03-13",
+      "event_name": "Pomexpo Norooz Bazaar",
+      "event_desc": "Persian New Year bazaar from Pomexpo with vendors of Norooz cookies, baklava, Persian food and drinks, plus crafts, jewelry and decor. Saturday, March 13, 2027; venue, hours and admission are to be announced. The 2026 bazaar, free with RSVP, was held in a 10,000 sq ft Flatiron gallery.",
+      "event_location": "Venue TBA, Manhattan, New York, NY",
+      "more_info": "official page: https://www.pomexpo.com/"
+    },
+    {
+      "event_id": 181,
+      "event_date": "March 2027 (estimated month, dates TBA)",
+      "event_name": "Spring Equinox Festival at the Museum of Jewish Heritage",
+      "event_desc": "Nowruz celebration at the Museum of Jewish Heritage, with Persian food at a tea house overlooking New York Harbor, free museum admission and a $10 suggested donation in 2026. 2027 date not yet announced; it ran on Sunday, March 29, 2026.",
+      "event_location": "Museum of Jewish Heritage, 36 Battery Pl, Battery Park City, New York, NY 10280",
+      "more_info": "official page: https://mjhnyc.org/events/sef26/"
+    },
+    {
+      "event_id": 182,
+      "event_date": "November 2027 (estimated month, dates TBA)",
+      "event_name": "Danish Christmas Fair",
+      "event_desc": "Christmas fair at the Danish Seamen's Church in Brooklyn Heights, with Danish goods and foods both days and, on Saturday at Plymouth Church, hot glögg, æbleskiver, pork roast sandwiches and tartlets. 2027 dates not yet announced; it ran November 21 and 22, 2026.",
+      "event_location": "Danish Seamen's Church, 102 Willow St, Brooklyn Heights, Brooklyn, NY 11201",
+      "more_info": "official page: https://www.dskny.org/christmas-fair"
+    },
+    {
+      "event_id": 183,
+      "event_date": "2027-03-13",
+      "event_name": "Mundo Food Festival",
+      "event_desc": "Free international food festival from Latin City at Greenwood Park, with Latin American food alongside vendors sharing flavors from Asia, Africa, the Pacific Islands, the United States and Europe. Saturday, March 13, 2027, 12:00 PM - 5:00 PM; free RSVP required.",
+      "event_location": "Greenwood Park, 555 7th Ave, South Slope, Brooklyn, NY 11215",
+      "more_info": "eventbrite: https://www.eventbrite.com/e/mundo-food-festival-2027-brooklyn-ny-tickets-2004680884490"
+    },
+    {
+      "event_id": 184,
+      "event_date": "2027-05-02",
+      "event_name": "Parrilla Latin American BBQ Festival",
+      "event_desc": "Free BBQ festival from Latin City at Greenwood Park, with food vendors celebrating the grill, from skewers to smoky specialties inspired by cuisines around the world. Sunday, May 2, 2027, 12:00 PM - 5:00 PM; free RSVP required.",
+      "event_location": "Greenwood Park, 555 7th Ave, South Slope, Brooklyn, NY 11215",
+      "more_info": "eventbrite: https://www.eventbrite.com/e/parrilla-latin-american-bbq-festival-in-brooklyn-by-latin-city-tickets-2004681636740"
+    },
+    {
+      "event_id": 185,
+      "event_date": "2027-08-22",
+      "event_name": "Latin City Sazón Festival",
+      "event_desc": "Free Latin food festival from Latin City at Greenwood Park, with vendors serving the flavors of the Caribbean and Central and South America. Sunday, August 22, 2027, 12:00 PM - 5:00 PM; free RSVP required. It last ran on August 30, 2026.",
+      "event_location": "Greenwood Park, 555 7th Ave, South Slope, Brooklyn, NY 11215",
+      "more_info": "eventbrite: https://www.eventbrite.com/e/sazon-latin-food-festival-2027-brooklyns-taste-of-latin-american-food-tickets-2004681796217"
+    },
+    {
+      "event_id": 186,
+      "event_date": "2027-08-06",
+      "event_name": "FoodeesFest Staten Island",
+      "event_desc": "Free food truck festival at the Staten Island Mall with 40+ food trucks and vendors and dozens of craft artisans. Friday to Sunday, August 6 to 8, 2027: 1 PM to 9 PM Friday, 11 AM to 9 PM Saturday, 11 AM to 7 PM Sunday; registering is optional. Vendors include Country Bwoy Flavor, Empanada Papa and Lechonbae.",
+      "event_location": "Staten Island Mall, 2655 Richmond Ave, Staten Island, NY 10314",
+      "more_info": "official page: https://www.foodeesfest.com/event/staten-island-ny-2027"
+    },
+    {
+      "event_id": 186,
+      "event_date": "2027-08-07",
+      "event_name": "FoodeesFest Staten Island",
+      "event_desc": "Free food truck festival at the Staten Island Mall with 40+ food trucks and vendors and dozens of craft artisans. Friday to Sunday, August 6 to 8, 2027: 1 PM to 9 PM Friday, 11 AM to 9 PM Saturday, 11 AM to 7 PM Sunday; registering is optional. Vendors include Country Bwoy Flavor, Empanada Papa and Lechonbae.",
+      "event_location": "Staten Island Mall, 2655 Richmond Ave, Staten Island, NY 10314",
+      "more_info": "official page: https://www.foodeesfest.com/event/staten-island-ny-2027"
+    },
+    {
+      "event_id": 186,
+      "event_date": "2027-08-08",
+      "event_name": "FoodeesFest Staten Island",
+      "event_desc": "Free food truck festival at the Staten Island Mall with 40+ food trucks and vendors and dozens of craft artisans. Friday to Sunday, August 6 to 8, 2027: 1 PM to 9 PM Friday, 11 AM to 9 PM Saturday, 11 AM to 7 PM Sunday; registering is optional. Vendors include Country Bwoy Flavor, Empanada Papa and Lechonbae.",
+      "event_location": "Staten Island Mall, 2655 Richmond Ave, Staten Island, NY 10314",
+      "more_info": "official page: https://www.foodeesfest.com/event/staten-island-ny-2027"
+    },
+    {
+      "event_id": 187,
+      "event_date": "May 2027 (estimated month, dates TBA)",
+      "event_name": "Sunnyside Night Market",
+      "event_desc": "Free night market at Lowery Plaza under the 7 train in Sunnyside from the Sunnyside Shines BID, with food pop-ups and street eats among its vendors. 2027 dates not yet announced; in 2026 it ran on May 22, its first AAPI edition, and September 18.",
+      "event_location": "40th Street-Lowery Plaza, Queens Blvd, Sunnyside, Queens, NY 11104",
+      "more_info": "official page: https://sunnysideshines.org/events/sunnysidenightmarket-3-2/"
+    },
+    {
+      "event_id": 187,
+      "event_date": "September 2027 (estimated month, dates TBA)",
+      "event_name": "Sunnyside Night Market",
+      "event_desc": "Free night market at Lowery Plaza under the 7 train in Sunnyside from the Sunnyside Shines BID, with food pop-ups and street eats among its vendors. 2027 dates not yet announced; in 2026 it ran on May 22, its first AAPI edition, and September 18.",
+      "event_location": "40th Street-Lowery Plaza, Queens Blvd, Sunnyside, Queens, NY 11104",
+      "more_info": "official page: https://sunnysideshines.org/events/sunnysidenightmarket-3-2/"
+    },
+    {
+      "event_id": 188,
+      "event_date": "May 2027 (estimated month, dates TBA)",
+      "event_name": "AAPI Night Market at Barclays Center",
+      "event_desc": "Free AAPI Heritage Month night market at Barclays Center with complimentary food from local vendors, performances and kids' activities, free with RSVP. 2027 date not yet announced; it ran on Wednesday, May 20, 2026.",
+      "event_location": "Barclays Center, 620 Atlantic Ave, Prospect Heights, Brooklyn, NY 11217",
+      "more_info": "official page: https://www.barclayscenter.com/events/detail/aapi-night-market-2026"
+    },
+    {
+      "event_id": 189,
+      "event_date": "July 2027 (estimated month, dates TBA)",
+      "event_name": "Thai SELECT Festival",
+      "event_desc": "Free-entry Thai food festival in Grand Central's Vanderbilt Hall, with signature dishes for sale from 15 Thai SELECT-certified New York restaurants. 2027 date not yet announced; it ran on Tuesday, July 21, 2026, at lunchtime. Past vendors include Wayla, Soothr and Nuar.",
+      "event_location": "Vanderbilt Hall, Grand Central Terminal, 89 E 42nd St, Midtown, New York, NY 10017",
+      "more_info": "official page: https://thaiselect.com/news/detail/134; trusted source: https://secretnyc.co/thai-select-festival-grand-central-terminal-vanderbilt-hall-july-2026/"
+    },
+    {
+      "event_id": 190,
+      "event_date": "May 2027 (estimated month, dates TBA)",
+      "event_name": "Japan Village Night Market",
+      "event_desc": "Free night market in Japan Village's courtyard at Industry City with live music, local art vendors, games and Japanese food and drinks. 2027 dates not yet announced; in 2026 it ran on Fridays, May 29, July 17, August 21 and September 25.",
+      "event_location": "Japan Village Courtyard, Industry City, 934 3rd Ave, Sunset Park, Brooklyn, NY 11232",
+      "more_info": "official social/event page: https://www.instagram.com/japanvillagebrooklyn/; trusted source: https://events.brooklynpaper.com/event/night-market/"
+    },
+    {
+      "event_id": 190,
+      "event_date": "July 2027 (estimated month, dates TBA)",
+      "event_name": "Japan Village Night Market",
+      "event_desc": "Free night market in Japan Village's courtyard at Industry City with live music, local art vendors, games and Japanese food and drinks. 2027 dates not yet announced; in 2026 it ran on Fridays, May 29, July 17, August 21 and September 25.",
+      "event_location": "Japan Village Courtyard, Industry City, 934 3rd Ave, Sunset Park, Brooklyn, NY 11232",
+      "more_info": "official social/event page: https://www.instagram.com/japanvillagebrooklyn/; trusted source: https://events.brooklynpaper.com/event/night-market/"
+    },
+    {
+      "event_id": 190,
+      "event_date": "August 2027 (estimated month, dates TBA)",
+      "event_name": "Japan Village Night Market",
+      "event_desc": "Free night market in Japan Village's courtyard at Industry City with live music, local art vendors, games and Japanese food and drinks. 2027 dates not yet announced; in 2026 it ran on Fridays, May 29, July 17, August 21 and September 25.",
+      "event_location": "Japan Village Courtyard, Industry City, 934 3rd Ave, Sunset Park, Brooklyn, NY 11232",
+      "more_info": "official social/event page: https://www.instagram.com/japanvillagebrooklyn/; trusted source: https://events.brooklynpaper.com/event/night-market/"
+    },
+    {
+      "event_id": 190,
+      "event_date": "September 2027 (estimated month, dates TBA)",
+      "event_name": "Japan Village Night Market",
+      "event_desc": "Free night market in Japan Village's courtyard at Industry City with live music, local art vendors, games and Japanese food and drinks. 2027 dates not yet announced; in 2026 it ran on Fridays, May 29, July 17, August 21 and September 25.",
+      "event_location": "Japan Village Courtyard, Industry City, 934 3rd Ave, Sunset Park, Brooklyn, NY 11232",
+      "more_info": "official social/event page: https://www.instagram.com/japanvillagebrooklyn/; trusted source: https://events.brooklynpaper.com/event/night-market/"
+    },
+    {
+      "event_id": 191,
+      "event_date": "May 2027 (dates TBA)",
+      "event_name": "AAPI Food Festival at The Center",
+      "event_desc": "Free AAPI food festival at The Center in the West Village with LGBTQ+ AAPI food vendors and performances, free with RSVP. The Center has announced a May 2027 edition without a date; the 2026 festival ran on Saturday, May 16. Past vendors include Bibingka Mama, Pocha 89 and Sen Saigon.",
+      "event_location": "The Center, 208 W 13th St, West Village, New York, NY 10011",
+      "more_info": "official page: https://gaycenter.org/aapi/"
+    },
+    {
+      "event_id": 192,
+      "event_date": "May 2027 (estimated month, dates TBA)",
+      "event_name": "Thai Next",
+      "event_desc": "Free Thai arts and food fair from the Royal Thai Consulate-General and the Thai Theatre Foundation, with Thai food and merchandise from 30+ vendors, free with registration. 2027 date not yet announced; it ran on Sunday, May 17, 2026, at The Foundry in Long Island City.",
+      "event_location": "The Foundry, 42-38 9th St, Long Island City, Queens, NY 11101",
+      "more_info": "official page: https://www.thaitheatre.org/en/thainext2026"
+    },
+    {
+      "event_id": 193,
+      "event_date": "August 2027 (estimated month, dates TBA)",
+      "event_name": "Black VegFest",
+      "event_desc": "Free vegan festival in Lincoln Terrace Park in Crown Heights with about 23 Black-owned vegan food and drink booths, talks and a market, free with RSVP. 2027 date not yet announced; it ran on Saturday, August 8, 2026. Past vendors include Squash the Beef and Nana's A Vegan.",
+      "event_location": "Lincoln Terrace Park, Crown Heights, Brooklyn, NY 11213",
+      "more_info": "official page: https://www.blackvegfest.org/"
+    },
+    {
+      "event_id": 194,
+      "event_date": "October 2027 (estimated month, dates TBA)",
+      "event_name": "Lunch Box Food Fair",
+      "event_desc": "Free-entry lunchtime food fair at Fosun Plaza from the Downtown Alliance, where newer Lower Manhattan restaurants sell $10 boxed lunches. 2027 date not yet announced; its fifth edition ran on Wednesday, October 7, 2026, at lunchtime. Past vendors include Sam Ping's Chinese BBQ and Sadie's.",
+      "event_location": "Fosun Plaza, 28 Liberty St, Financial District, New York, NY 10005",
+      "more_info": "official page: https://downtownny.com/lunch-box/"
+    },
+    {
+      "event_id": 195,
+      "event_date": "September 2027 (estimated month, dates TBA)",
+      "event_name": "Astoria Brasil Fest",
+      "event_desc": "Free Brazilian street festival on the 31st Ave Open Street in Astoria, with vendors selling pão de queijo, brigadeiros and other Brazilian food. 2027 date not yet announced; the first festival ran on Saturday, September 5, 2026. Past vendors include Bahia Taste and Minas Bites.",
+      "event_location": "31st Ave between 33rd St and 35th St, Astoria, Queens, NY 11106",
+      "more_info": "official page: https://www.31staveopenstreet.org/events"
+    },
+    {
+      "event_id": 196,
+      "event_date": "June 2027 (estimated month, dates TBA)",
+      "event_name": "Tikkun BBQ Community Cookout",
+      "event_desc": "Free community cookouts where Tikkun BBQ gives away small portions of live-fire Queens-style BBQ and hot dogs, with movies, music and art. 2027 dates and location not yet announced; in 2026 they ran on the 31st Ave Open Street in Astoria on June 20, July 25 and August 22.",
+      "event_location": "Astoria, Queens, NY",
+      "more_info": "official page: https://www.31staveopenstreet.org/community-cookouts"
+    },
+    {
+      "event_id": 196,
+      "event_date": "July 2027 (estimated month, dates TBA)",
+      "event_name": "Tikkun BBQ Community Cookout",
+      "event_desc": "Free community cookouts where Tikkun BBQ gives away small portions of live-fire Queens-style BBQ and hot dogs, with movies, music and art. 2027 dates and location not yet announced; in 2026 they ran on the 31st Ave Open Street in Astoria on June 20, July 25 and August 22.",
+      "event_location": "Astoria, Queens, NY",
+      "more_info": "official page: https://www.31staveopenstreet.org/community-cookouts"
+    },
+    {
+      "event_id": 196,
+      "event_date": "August 2027 (estimated month, dates TBA)",
+      "event_name": "Tikkun BBQ Community Cookout",
+      "event_desc": "Free community cookouts where Tikkun BBQ gives away small portions of live-fire Queens-style BBQ and hot dogs, with movies, music and art. 2027 dates and location not yet announced; in 2026 they ran on the 31st Ave Open Street in Astoria on June 20, July 25 and August 22.",
+      "event_location": "Astoria, Queens, NY",
+      "more_info": "official page: https://www.31staveopenstreet.org/community-cookouts"
     }
   ]
 }
